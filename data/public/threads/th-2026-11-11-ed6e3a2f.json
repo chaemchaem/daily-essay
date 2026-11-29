@@ -3,7 +3,7 @@
   "title": "정부, '조작기소 특검법' 10일 국무회의 미상정…법리 검토 착수",
   "category": "politics",
   "firstDate": "2026-11-11",
-  "lastDate": "2026-11-28",
+  "lastDate": "2026-11-29",
   "topics": [
     {
       "id": "2026-11-11-ed6e3a2f",
@@ -160,6 +160,30 @@
           "outlet": "SBS",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867184&cooper=RSSREADER",
           "publishedAt": "2026-11-27T17:24:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "summary": "국민의힘이 조작기소 특검법 및 대법원장 탄핵에 반발하여 대전에서 장외 규탄대회를 개최함",
+      "articles": [
+        {
+          "title": "장동혁 \"재판재개는 국민의 발포명령\"…국힘, 대전서 규탄대회",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261128041000001",
+          "publishedAt": "2026-11-28T17:29:39+09:00"
+        },
+        {
+          "title": "장동혁 \"재판 재개는 국민의 발포 명령\"…국민의힘, 대전서 규탄대회",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868034&cooper=RSSREADER",
+          "publishedAt": "2026-11-28T18:57:00+09:00"
+        },
+        {
+          "title": "국힘, 대전서 규탄대회…“재판재개는 국민 발포명령, 靑으로 진격”",
+          "outlet": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261128/135107812/1",
+          "publishedAt": "2026-11-28T19:10:00+09:00"
         }
       ]
     }

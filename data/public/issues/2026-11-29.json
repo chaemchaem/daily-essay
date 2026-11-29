@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "number": 22,
+  "state": "all_held",
+  "stateLabel": "검토 통과 주제 없음",
+  "window": {
+    "primaryStart": "2026-11-28T00:00:00+09:00",
+    "primaryEnd": "2026-11-29T00:00:00+09:00",
+    "overlapStart": "2026-11-26T00:00:00+09:00"
+  },
+  "infoCutoff": "2026-11-29T07:11:15+09:00",
+  "generatedAt": "2026-11-29T09:41:53+09:00",
+  "publishedAt": null,
+  "recovered": null,
+  "topics": [],
+  "counts": {
+    "published": 0,
+    "held": 4,
+    "failed": 0,
+    "deferredBudget": 0,
+    "candidates": 30
+  },
+  "heldSummary": [
+    {
+      "reason": "근거 부족",
+      "count": 4
+    }
+  ],
+  "noTopicReason": null,
+  "followUpNews": [
+    {
+      "threadId": "th-2026-11-28-5e14a76c",
+      "summary": "전국철도노동조합 준법투쟁(안전운행 투쟁) 첫 주말인 28일 오후 5시 기준 수도권 광역전철 105대가 20분 이상 지연 운행되었다.",
+      "eventDate": "2026-11-28"
+    },
+    {
+      "threadId": "th-2026-11-11-ed6e3a2f",
+      "summary": "국민의힘이 조작기소 특검법 및 대법원장 탄핵에 반발하여 대전에서 장외 규탄대회를 개최함",
+      "eventDate": "2026-11-28"
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-29T09:41:53+09:00",
+      "change": "상태 기록: all_held"
+    }
+  ],
+  "test": false
+}

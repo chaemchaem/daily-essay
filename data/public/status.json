@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:49:15+09:00",
+  "generatedAt": "2026-11-29T09:41:53+09:00",
   "paused": false,
   "pausedReason": null,
   "schedule": {
@@ -8,7 +8,7 @@
     "timezone": "Asia/Seoul",
     "daily": true
   },
-  "nextScheduledPublish": "2026-11-29T09:00:00+09:00",
+  "nextScheduledPublish": "2026-11-30T09:00:00+09:00",
   "lastSuccessfulPublish": {
     "date": "2026-11-28",
     "publishedAt": "2026-11-28T09:46:54+09:00",
@@ -19,12 +19,23 @@
     "state": "all_held",
     "stateLabel": "검토 통과 주제 없음",
     "published": 0,
-    "held": 0,
+    "held": 4,
     "failedStage": null,
     "message": null
   },
   "lock": null,
   "recentRuns": [
+    {
+      "id": "2026-11-29T0941-scheduled-2026-11-29",
+      "kind": "scheduled",
+      "targetDate": "2026-11-29",
+      "startedAt": "2026-11-29T09:41:53+09:00",
+      "finishedAt": "2026-11-29T09:41:53+09:00",
+      "outcome": "all_held",
+      "outcomeLabel": "검토 통과 주제 없음",
+      "failedStep": null,
+      "trigger": "cron"
+    },
     {
       "id": "2026-11-29T0749-scheduled-2026-11-29",
       "kind": "scheduled",
@@ -176,17 +187,6 @@
       "finishedAt": "2026-11-25T09:52:30+09:00",
       "outcome": "partial",
       "outcomeLabel": "일부 발행",
-      "failedStep": null,
-      "trigger": "cron"
-    },
-    {
-      "id": "2026-11-24T1318-scheduled-2026-11-24",
-      "kind": "scheduled",
-      "targetDate": "2026-11-24",
-      "startedAt": "2026-11-24T13:18:37+09:00",
-      "finishedAt": "2026-11-24T13:18:37+09:00",
-      "outcome": "already_published",
-      "outcomeLabel": "already_published",
       "failedStep": null,
       "trigger": "cron"
     }
