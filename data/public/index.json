@@ -5,9 +5,18 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-11-29T12:56:30+09:00",
+  "generatedAt": "2026-11-30T10:23:53+09:00",
   "latestPublished": "2026-11-28",
   "issues": [
+    {
+      "date": "2026-11-30",
+      "number": 23,
+      "state": "all_held",
+      "stateLabel": "검토 통과 주제 없음",
+      "count": 0,
+      "held": 4,
+      "topics": []
+    },
     {
       "date": "2026-11-29",
       "number": 22,

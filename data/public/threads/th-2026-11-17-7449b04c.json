@@ -3,7 +3,7 @@
   "title": "수능 앞두고 AI 부정행위 우려…정부 와이파이 차단 등 긴급 대책 추진",
   "category": "education",
   "firstDate": "2026-11-17",
-  "lastDate": "2026-11-28",
+  "lastDate": "2026-11-30",
   "topics": [
     {
       "id": "2026-11-17-7449b04c",
@@ -244,6 +244,36 @@
           "outlet": "세이프타임즈",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xMXg0dDlaZ2wyVUJRMVRYS25zcnZFbm5Wa2FTdEtlWnFLZFFKVTAzSWNUaC1OTTkxTF8zTlZoS3VtMGlzS1Q2TlVieXdpQ180X1Q0dGwybVNGenlpMDJvV0RUaEhiTHdpNWdhR1lxS2dSRlXSAXNBVV95cUxNcTF4NHQ5WmdsMlVCUTFUWEtuc3J2RW5uVmthU3RLZVpxS2RRSlUwM0ljVGgtTk05MUxfM05WaEt1bTBpc0tUNk5VYnl3aUNfNF9UNHRsMm1TRnp5aTAyb1dEVGhIYkx3aTVnYUdZcUtnUkZV?oc=5",
           "publishedAt": "2026-11-27T20:29:19+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "경찰이 법학적성시험(LEET) 만점자 사망 사건 수사와 관련해 고인의 스마트폰을 확보하고 부정행위 공범 및 외부 연계 여부에 대한 수사를 본격화했다.",
+      "articles": [
+        {
+          "title": "경찰, ‘리트 만점’ 고 이진우 씨 휴대전화 확보",
+          "outlet": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3SVN5MkdoeE1nbHZOY1R4cExnQVMtVDlwN3d3cTRHallnMWlueFRtSEdvMFJDMF91NU5DTEJTZjdBSVIza2theGdfcm90ZzF5TlFld0xlQnhObzg?oc=5",
+          "publishedAt": "2026-11-29T11:39:00+09:00"
+        },
+        {
+          "title": "경찰, '리트 만점' 故이진우 휴대전화 확보…공범 여부 수사",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261129025900004",
+          "publishedAt": "2026-11-29T11:49:38+09:00"
+        },
+        {
+          "title": "경찰, '리트 만점' 고 이진우 휴대전화 확보…공범 여부 수사",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868669&cooper=RSSREADER",
+          "publishedAt": "2026-11-29T13:39:00+09:00"
+        },
+        {
+          "title": "'리트 만점' 고 이진우 휴대폰 확보했다…공범 여부 수사",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868697&cooper=RSSREADER",
+          "publishedAt": "2026-11-29T18:40:00+09:00"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "title": "한은 기준금리 3.25%로 인상 및 내년 성장률 4.1% 상향",
   "category": "finance",
   "firstDate": "2026-11-27",
-  "lastDate": "2026-11-27",
+  "lastDate": "2026-11-30",
   "topics": [
     {
       "id": "2026-11-27-c374f06e",
@@ -12,5 +12,30 @@
       "kind": "new"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "summary": "한국은행의 기준금리 인상 조치에 따라 시중은행들이 이번 주부터 예금 금리를 연달아 올려 연 4%대 예금 상품이 등장했다.",
+      "articles": [
+        {
+          "title": "기준금리 인상에 은행 예금금리 줄인상…연 4%대 속속 등장",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261128052700002",
+          "publishedAt": "2026-11-30T05:55:01+09:00"
+        },
+        {
+          "title": "기준금리 인상에 은행 예금금리 줄인상…연 4%대 속속 등장",
+          "outlet": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8waWNmbFRTTFpSWUpmNHJkb3pQZmpLVWJTdTVVYzZEUXRkNGpXQTY1UzhVOU0tQ2txR0dDVUR3dXoyM1ppd0VHOHhNRW5fQ2Z1VUE?oc=5",
+          "publishedAt": "2026-11-30T05:55:01+09:00"
+        },
+        {
+          "title": "기준금리 따라 은행 예금금리도…연 3%대→4%대 속속",
+          "outlet": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VMDBFMnpzSXEwOTI3VWZfekJ0TG9PaU53bVJTMC1keHhRdjlOak5wUzN4TVVBRjRndndSZVpaNEtERWVSZDR3V1VYd0dkR1RHTHdn0gFYQVVfeXFMT3hneVk4cDdDRlNCOWhpZUxXV0pBc193S2F0SG1TNW1ZWnQtSjlLZEJyejQxblQtOHRJLU96OTMtMi1kVTE2S1RUTE9GMXhGdF9qclJXVGZwRw?oc=5",
+          "publishedAt": "2026-11-30T06:19:00+09:00"
+        }
+      ]
+    }
+  ]
 }
