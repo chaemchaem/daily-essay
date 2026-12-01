@@ -3,7 +3,7 @@
   "title": "한은 기준금리 3.25%로 인상 및 내년 성장률 4.1% 상향",
   "category": "finance",
   "firstDate": "2026-11-27",
-  "lastDate": "2026-11-30",
+  "lastDate": "2026-12-01",
   "topics": [
     {
       "id": "2026-11-27-c374f06e",
@@ -34,6 +34,96 @@
           "outlet": "SBS Biz",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VMDBFMnpzSXEwOTI3VWZfekJ0TG9PaU53bVJTMC1keHhRdjlOak5wUzN4TVVBRjRndndSZVpaNEtERWVSZDR3V1VYd0dkR1RHTHdn0gFYQVVfeXFMT3hneVk4cDdDRlNCOWhpZUxXV0pBc193S2F0SG1TNW1ZWnQtSjlLZEJyejQxblQtOHRJLU96OTMtMi1kVTE2S1RUTE9GMXhGdF9qclJXVGZwRw?oc=5",
           "publishedAt": "2026-11-30T06:19:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "summary": "기준금리 인상 이후 개별 시중은행(우리은행)의 수신 금리 상향 결정 보도이다.",
+      "articles": [
+        {
+          "title": "기준금리 인상 발맞춰 수신 금리 올린다…우리은행, 주요 예·적금 기본금리 최대 0.25%p 상향",
+          "outlet": "더페어",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12TVhpdi1uaFJTLU8tNkpKUnFCQk82RmF3WnNWbUdqYTlYNmtZYzhFb0tWQWtvSGw1RFpZN2g3bG9DTkNpVm9pcUdBTmt1UzRIb0ZoSE9iQ29kTGtOalNCUUJHZktQS3dHMloxaG9reTbSAXRBVV95cUxOUGVtYzhSOWx6dHh3MjhIYWYyeFpGckhxd3BkaVAxVzlyVUMwZnlnSU1veXdYeEdYQzNYY3dNaXI4Qk1feDQwOHlDZEJROHMyS0pNMkNsSU1hdW54Q0hzSE5EZnptLUhMSFduMmc4Z2ZhODhqWQ?oc=5",
+          "publishedAt": "2026-12-01T08:26:27+09:00"
+        },
+        {
+          "title": "우리은행, 예·적금 금리 최대 0.25%p 인상…기준금리 인상 반영",
+          "outlet": "이코노뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLMG9SZm85ejRnQjRYeHN1TVhlMjhUYUNSdjZuXzNrU000SFFDY1lrYjI2LWhWc3lMdmNUbnFvS0NNRS1jaHFpR2o5d09RbGxZWHpKZDROMC1UN3VfTEZpTnJiNGE2WDZQdGRBb004bw?oc=5",
+          "publishedAt": "2026-12-01T09:00:00+09:00"
+        },
+        {
+          "title": "우리은행, 기준금리 인상 반영해 예·적금 금리 상향",
+          "outlet": "팝콘뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9scjRTUE5xblBzZVI3MldyZ3lTVVZyQ0pTbW9SNlJwVWhWSDdneTVzUmJYY205bkVvcGxGRkV5YUFWd3kzV1NzXzIzUzJoZERlMUZuQVY2emtJaUFwNjUzNUtGRWVSSzBhamdVYUF1QdIBckFVX3lxTE9Gbld0RmVIaGpyblNqMUo4a1AxbTVFS2hfWEluYlBHb29qY3k5bTFEcThIT0pLcXU3a05ISHowOWpsZ3lBMm55NmpHN2wxU21BY2tFdHJFZGFCck4weDQ5Y2pySElkNDFUM3czbGtuZjI2UQ?oc=5",
+          "publishedAt": "2026-12-01T09:15:32+09:00"
+        },
+        {
+          "title": "다시 열린 고금리 시대…우리은행, 예·적금 금리 인상",
+          "outlet": "주간한국",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTW93NTRWSFp6WWtQQ1ZvS1o5Mjc4enJCdllNNzY0VVNXdl9TUEJ3cHNvNldsVzllbW13R19jR1NrRE5RQnJYbzlLYVVlbVVKZUZwU0puS1ZJSERkbkdOeU1YQ3pqRWdidWlIcWhnNGzSAXRBVV95cUxOUGRZTEVaa0RFMGNuaDhwelE0WnUtdjBtdzd6bXpEMlROTGRUNUZjZTZUbGdQOVVLdUh5WkRQSTg1c2xralZiOFBIYnlNMEtnSjV4R0N2Yzc2bzBPcC1KUjVIRXN4MkNmVnVBVjk5WUN3dmI5Zw?oc=5",
+          "publishedAt": "2026-12-01T10:11:09+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "summary": "한국은행의 금리 인상 조치에 관한 외신(블룸버그)의 분석 보도가 추가되었다.",
+      "articles": [
+        {
+          "title": "블룸버그 \"한은, AI 거품에도 물가 우선 '대담한 베팅'\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201047800009",
+          "publishedAt": "2026-12-01T09:37:17+09:00"
+        },
+        {
+          "title": "AI 투자와 물가 사이…한은이 감수한 대담한 금리 베팅 : 금융",
+          "outlet": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NQmpsYVk4Ri1GV3p6RnFOWnQtVWJxUDd1eHB5bXpWNnl0aEdoRF9MRkxGeFg2WUM0NnZSSHpSMTRMbGl3ZUtrY3ZkQQ?oc=5",
+          "publishedAt": "2026-12-01T09:44:46+09:00"
+        },
+        {
+          "title": "블룸버그 한국은행, 금리인상은 '대담한 베팅'",
+          "outlet": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZVzJpYXFrR3lua0l4OS1WMUg3aHpHaUNyWUU1SHYzMHBleEU5S1Nzc3doa1NMTEFtcno2cGQtbHFlek5sVWdtZ1VXcENaTEljei130gFYQVVfeXFMTXB5N0ZYbWo0Rm0ybzdKT3ctOGRwSTNGSjZtRUE5RFZyZERBUllNRnB2VzNPT2RPbWNYVGt5eU8zSE1yMWVOWnR2ejNDYnRTS1dGdjFoSzVKTQ?oc=5",
+          "publishedAt": "2026-12-01T09:55:00+09:00"
+        },
+        {
+          "title": "블룸버그 “한은, AI 거품에도 물가 우선…‘대담한 베팅’”",
+          "outlet": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qVmlVbTV1aUhZa1VkLVVjMmV5M2tBUlZXc3hDUTk2YlY3LTA1UWFVaml3LW9zNm05a2JQNmQzUVJ0RlRsVE1VZHRZYUNEdUt5dEhCcXdvQ1hBLTQ?oc=5",
+          "publishedAt": "2026-12-01T09:58:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "summary": "민간 투자은행의 한국 기준금리 추가 인상 전망 수정치가 공개되었다.",
+      "articles": [
+        {
+          "title": "모건스탠리 \"한은 내년 금리 2번 더 인상…3.75%까지 올릴 것\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201077300008",
+          "publishedAt": "2026-12-01T10:50:46+09:00"
+        },
+        {
+          "title": "모건스탠리 \"한은 내년 금리 2번 더 인상…3.75%까지 올릴 것\"",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZQTFEMGJDZ1RqcnNUNTAycU5yRFVITGs2TWU3LXFxVzBOb1N3QnFSTi1IOWlpLUlvZHNjWElYQ2ZBN0FEOExwamhSM0JQbFJrRkpGcllOVTFlblXSAWBBVV95cUxOYVI1c3Z3RUM0R1E0eDl6cVMyQzJreldneV9Zcl9sNkJjNjFnaEVYZExfLU1KejkwbDBEVmFObDJJQnpPMGRkRUtVajlCVWJrakdIaXVyTEMzOXYzbWotejI?oc=5",
+          "publishedAt": "2026-12-01T10:50:46+09:00"
+        },
+        {
+          "title": "모건스탠리 한은 내년 금리 2번 더 인상…성장률 3.0→3.5%",
+          "outlet": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvUUJXb19WeXBHOE10Zk04V2lka2IteTV1WGVMV0ZWQllZSkN0RDRYSTVGRi1sTjJQT0FXQUZPdmxKYWh3QkRTZFl1MEJ6LXZrdlN30gFYQVVfeXFMUG5TcVg4a3Y0REZQMDl1RU00a3VCS1FRampybUc2bE1WRW5TQmNqTjA1UnY5UnJTaGRJT05uNS0wbTZTWmxQU0NqY3ROX0ZNTENBQ1Z6ZlZaMA?oc=5",
+          "publishedAt": "2026-12-01T11:31:00+09:00"
+        },
+        {
+          "title": "“한은 내년 금리 2번 더 인상, 3.75%까지 올릴 것” 모건스탠리 ‘수정’ 예측",
+          "outlet": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MYUNvME82Z0lONTFwUUJFZ3dUN1JLQmpXMFpmRmZKczFXY0ZTYm5qNkVwYUJCTDBvV3ctQUEwTXJsMnJQWk1hcU1WVFYySVNpUXBJUFVB?oc=5",
+          "publishedAt": "2026-12-01T13:03:40+09:00"
         }
       ]
     }

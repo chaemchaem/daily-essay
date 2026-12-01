@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-11-27",
+  "lastDate": "2026-12-01",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -124,6 +124,36 @@
           "outlet": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261126095100001",
           "publishedAt": "2026-11-26T11:58:07+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "summary": "대법원장 탄핵 추진 논란과 관련한 여당 원내지도부의 정치적 대야 비판 논평이 추가되었다.",
+      "articles": [
+        {
+          "title": "정점식,'曺탄핵 추진 비판' 법원에 \"李대통령 재판 진행해야\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201052000001",
+          "publishedAt": "2026-12-01T09:58:19+09:00"
+        },
+        {
+          "title": "정점식, '대법원장 탄핵 추진 비판' 법원에 \"이 대통령 재판 진행해야\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871449&cooper=RSSREADER",
+          "publishedAt": "2026-12-01T10:10:00+09:00"
+        },
+        {
+          "title": "국힘, ‘대법원장 탄핵 추진 비판’ 법원에 “李 부부 재판 진행해야”",
+          "outlet": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/01/547BYJUJO5DUPH2UGNUOKXLVUA/",
+          "publishedAt": "2026-12-01T10:37:17+09:00"
+        },
+        {
+          "title": "정점식 \"대법원장 탄핵 추진 중단하고 법원은 대통령 재판 진행해야\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871633&cooper=RSSREADER",
+          "publishedAt": "2026-12-01T11:15:00+09:00"
         }
       ]
     }
