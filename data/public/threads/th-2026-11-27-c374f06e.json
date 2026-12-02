@@ -3,7 +3,7 @@
   "title": "한은 기준금리 3.25%로 인상 및 내년 성장률 4.1% 상향",
   "category": "finance",
   "firstDate": "2026-11-27",
-  "lastDate": "2026-12-01",
+  "lastDate": "2026-12-02",
   "topics": [
     {
       "id": "2026-11-27-c374f06e",
@@ -124,6 +124,36 @@
           "outlet": "헤럴드경제",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MYUNvME82Z0lONTFwUUJFZ3dUN1JLQmpXMFpmRmZKczFXY0ZTYm5qNkVwYUJCTDBvV3ctQUEwTXJsMnJQWk1hcU1WVFYySVNpUXBJUFVB?oc=5",
           "publishedAt": "2026-12-01T13:03:40+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "summary": "한국은행의 12월 물가 및 수요 측 압력에 대한 구체적 전망치 발표.",
+      "articles": [
+        {
+          "title": "한은 \"12월 근원물가 3% 내외 높은 오름세 전망…수요측 압력 확대\"",
+          "outlet": "KB Think",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RRldLTHl0Zk1ZTTYxbGNlWWhBbFVnQTFoSXhnNFlHeThia0JvV29HdjJITndjTk1YcDFQeU8wS0dSU2pwQTdCQ1JENzVfWWowVnA0cEtKLXB6LWx4TjVvOV9XUlViTUc1b29VS0d3d09GUQ?oc=5",
+          "publishedAt": "2026-12-02T09:13:12+09:00"
+        },
+        {
+          "title": "한은 \"근원물가 3% 내외 높은 오름세 이어갈 것\"",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdWg3VF9rc0k3RkFjckgwYi1PLWtTdmRVVVpUNi1lMl9aMnY3T1dXak53NllFbHRDUjk3RWNTYlVqaVdfVDY4M295RjJLS2s5M2dsN2wwSGVkeUXSAWBBVV95cUxQSHFoUzdsSkJSdE8wTVluV2tZR1daQ2JtM3RxbUdKTWJhaU01eDA2dWlfM1ByOXdzcUlkMGU3UXk2TG9xVlpCOGhDdnRCU0YxOEZsaW9KVFJFbHAxTXd0bm8?oc=5",
+          "publishedAt": "2026-12-02T09:23:59+09:00"
+        },
+        {
+          "title": "한국은행 \"12월 근원 물가, 3% 내외 높은 오름세 예상\"",
+          "outlet": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdWZKd0l3bDBXLThMQXktQnZBMFMzRWtlcmZTTXR4VFl6bWhWaGgtQ2FoN1Q5elpBOUs3YWk4TkItZHFtTHNvZ3RkOU5YWDQxQnZFdDJhSWRST25zSXdJRWZreEtCTkh2UEVHLXVBTTVyejFDZm9NYXhBZFo1eGRXbkIyY0Mxdw?oc=5",
+          "publishedAt": "2026-12-02T09:33:00+09:00"
+        },
+        {
+          "title": "한국은행, 12월 물가 2%대 중후반 전망…근원물가는 3% 내외",
+          "outlet": "BBS불교방송",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50dmJKTUlxV1gyRUxoN2t4cl93SWtyRkVldjBqaF9vRWU5OG5UN0Zhd0N2LUNfTEZYZW1xQTdKbm9ONWRSaU85eGloM2tnMXVsaFNySVNTaG1Ka3Y4b3UzVGNwamJVRlEwSlJz?oc=5",
+          "publishedAt": "2026-12-02T10:20:39+09:00"
         }
       ]
     }

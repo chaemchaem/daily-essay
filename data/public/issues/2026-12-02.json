@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02",
+  "number": 25,
+  "state": "all_held",
+  "stateLabel": "검토 통과 주제 없음",
+  "window": {
+    "primaryStart": "2026-12-01T00:00:00+09:00",
+    "primaryEnd": "2026-12-02T00:00:00+09:00",
+    "overlapStart": "2026-11-29T00:00:00+09:00"
+  },
+  "infoCutoff": "2026-12-02T22:09:33+09:00",
+  "generatedAt": "2026-12-02T22:21:12+09:00",
+  "publishedAt": null,
+  "recovered": null,
+  "topics": [],
+  "counts": {
+    "published": 0,
+    "held": 4,
+    "failed": 0,
+    "deferredBudget": 0,
+    "candidates": 30
+  },
+  "heldSummary": [
+    {
+      "reason": "근거 부족",
+      "count": 3
+    },
+    {
+      "reason": "검토 미통과(수정 상한 도달 또는 차단 항목)",
+      "count": 1
+    }
+  ],
+  "noTopicReason": null,
+  "followUpNews": [
+    {
+      "threadId": "th-2026-11-27-c374f06e",
+      "summary": "한국은행의 12월 물가 및 수요 측 압력에 대한 구체적 전망치 발표.",
+      "eventDate": "2026-12-02"
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-12-02T22:21:12+09:00",
+      "change": "상태 기록: all_held"
+    }
+  ],
+  "test": false
+}
