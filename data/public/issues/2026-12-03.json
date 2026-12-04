@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "number": 26,
+  "state": "published",
+  "stateLabel": "발행",
+  "window": {
+    "primaryStart": "2026-12-02T00:00:00+09:00",
+    "primaryEnd": "2026-12-03T00:00:00+09:00",
+    "overlapStart": "2026-11-30T00:00:00+09:00"
+  },
+  "infoCutoff": "2026-12-03T00:39:57+09:00",
+  "generatedAt": "2026-12-04T11:31:08+09:00",
+  "publishedAt": "2026-12-04T11:31:08+09:00",
+  "recovered": null,
+  "topics": [
+    {
+      "id": "2026-12-03-34f11cf0",
+      "title": "첨단 기술 기업 CEO의 미 의회 청문회 우회 반출 시인과 안보 책임성 규명",
+      "headline": "미 하원 청문회 출석한 젠슨 황 엔비디아 CEO",
+      "category": "world",
+      "categoryLabel": "국제",
+      "kind": "follow_up",
+      "questionType": "정책 평가형",
+      "prompt": "제시문 (가)와 (나)는 엔비디아 CEO의 미 의회 청문회 증언을 계기로 드러난 첨단 반도체 우회 반출 사건과 이에 대한 국가의 대응 방식을 둘러싼 상반된 시각을 보여준다. '국가 안보와 수출 통제 위반에 대한 무관용 원칙 하의 엄중한 사후 법적 제재'라는 관점과 '글로벌 공급망의 구조적 한계를 고려한 투명한 준법·자율 통제 중심의 제도 개선'이라는 관점 간의 긴장 관계를 분석하시오. 이를 바탕으로 '정부는 반도체 우회 반출 사실이 확인된 첨단 기술 기업에 대해 영업 정지 및 강력한 사법적 처벌을 포함한 무관용 제재 조치를 즉각 단행해야 하는가'라는 명제에 대해 찬성과 반대 중 한 입장을 택하여, 상대 입장의 핵심 논거를 검토하고 자신의 논지를 1,500~2,000자(공백 포함)로 전개하시오.",
+      "chars": 1940,
+      "stances": [
+        "반대 — 공급망 현실을 고려한 자율 준법 체계 및 시스템 개선"
+      ],
+      "lateEntry": null,
+      "threadId": "th-2026-11-14-c2e85401",
+      "version": 1,
+      "hasCorrections": false
+    }
+  ],
+  "counts": {
+    "published": 1,
+    "held": 0,
+    "failed": 0,
+    "deferredBudget": 0,
+    "candidates": 30
+  },
+  "heldSummary": [],
+  "noTopicReason": null,
+  "followUpNews": [
+    {
+      "threadId": "th-2026-11-22-3063929f",
+      "summary": "미국 국무장관이 우크라이나 전쟁의 나토 영토 확산 위험을 직접 경고함",
+      "eventDate": "2026-12-02"
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-12-04T11:31:08+09:00",
+      "change": "주제 1건 발행"
+    }
+  ],
+  "test": false
+}
