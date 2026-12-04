@@ -3,7 +3,7 @@
   "title": "트럼프 행정부, 내년 1월 초 목표 러·우 종전 협상 추진 보도",
   "category": "world",
   "firstDate": "2026-11-22",
-  "lastDate": "2026-11-27",
+  "lastDate": "2026-12-03",
   "topics": [
     {
       "id": "2026-11-22-3063929f",
@@ -34,6 +34,36 @@
           "outlet": "동아일보",
           "url": "https://www.donga.com/news/Inter/article/all/20261127/135100823/1",
           "publishedAt": "2026-11-27T06:15:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "summary": "미국 국무장관이 우크라이나 전쟁의 나토 영토 확산 위험을 직접 경고함",
+      "articles": [
+        {
+          "title": "\"우크라전, 나토 영토로 번질 위험\"…美국무 경고",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202182500098",
+          "publishedAt": "2026-12-02T19:55:19+09:00"
+        },
+        {
+          "title": "美국무 \"우크라전, 나토 영토로 번질 위험\" 경고",
+          "outlet": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhdGRvb1FaWkx2a29FbFZNT3dSYnNjQ0Fab0puQzVMMDJsajBpNnVUbmxpTWdQLW9lVTNZeUo1a3ZFUmxBYm9ob2swMXV1dzBjUUtrLTRvYnRZU0lwTnd3MW9xZHdEUVk?oc=5",
+          "publishedAt": "2026-12-02T20:03:00+09:00"
+        },
+        {
+          "title": "루비오 美국무, 우크라 전쟁 나토 영토로 확산 가능성 경고",
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026120257117",
+          "publishedAt": "2026-12-02T20:21:13+09:00"
+        },
+        {
+          "title": "루비오 美국무 \"우크라전, 나토 영토로 번질 위험 커져\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202182551098",
+          "publishedAt": "2026-12-03T00:05:54+09:00"
         }
       ]
     }

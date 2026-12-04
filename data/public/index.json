@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-02T23:28:03+09:00",
-  "latestPublished": "2026-12-01",
+  "generatedAt": "2026-12-04T09:00:01+09:00",
+  "latestPublished": "2026-12-04",
   "issues": [
+    {
+      "date": "2026-12-04",
+      "number": 27,
+      "state": "published",
+      "stateLabel": "발행",
+      "count": 1,
+      "held": 0,
+      "topics": [
+        {
+          "id": "2026-12-04-55789e7a",
+          "title": "대통령 배우자의 매관매직 혐의에 대한 대법원 형량 확정과 사법적 단죄의 정당성",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "kind": "new"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "number": 25,

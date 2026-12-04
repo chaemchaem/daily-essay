@@ -3,7 +3,7 @@
   "title": "추경호 '계엄 표결 방해' 혐의 1심 무죄 선고",
   "category": "politics",
   "firstDate": "2026-11-19",
-  "lastDate": "2026-11-19",
+  "lastDate": "2026-12-04",
   "topics": [
     {
       "id": "2026-11-19-060e9fd6",
@@ -12,5 +12,24 @@
       "kind": "new"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-04",
+      "summary": "비상계엄 2주년 계기 군의 헌법 수호 및 국민 보호 다짐 발표",
+      "articles": [
+        {
+          "title": "국방부 \"내란 2년…軍, 헌법수호 국민보호 본연 임무에 집중\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203079900504",
+          "publishedAt": "2026-12-03T10:57:25+09:00"
+        },
+        {
+          "title": "국방부 “내란 2주년…군, 헌법수호 국민보호 본연 임무에 집중”",
+          "outlet": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbG9sLTNQN2VZbkE3NWhPM0RoQzNLNDBhRVVZMU55aVhrRlVfamN5Y2JqYThwd2NRallUbnczUmJWRlFhR3liWGItYXJadVJ3ZmY4eUhMX1hLSFMxblpPb1dOX2Z6OVpLbWxZZkpB?oc=5",
+          "publishedAt": "2026-12-03T20:23:00+09:00"
+        }
+      ]
+    }
+  ]
 }

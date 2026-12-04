@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-04",
+  "number": 27,
+  "state": "published",
+  "stateLabel": "발행",
+  "window": {
+    "primaryStart": "2026-12-03T00:00:00+09:00",
+    "primaryEnd": "2026-12-04T00:00:00+09:00",
+    "overlapStart": "2026-12-01T00:00:00+09:00"
+  },
+  "infoCutoff": "2026-12-04T02:22:23+09:00",
+  "generatedAt": "2026-12-04T03:52:44+09:00",
+  "publishedAt": "2026-12-04T09:00:01+09:00",
+  "recovered": null,
+  "topics": [
+    {
+      "id": "2026-12-04-55789e7a",
+      "title": "대통령 배우자의 매관매직 혐의에 대한 대법원 형량 확정과 사법적 단죄의 정당성",
+      "headline": "대법, 김건희 '매관매직 혐의' 징역 5년 확정",
+      "category": "politics",
+      "categoryLabel": "정치",
+      "kind": "new",
+      "questionType": "가치 충돌형",
+      "prompt": "제시문 (가)와 (나)는 전직 대통령 배우자의 매관매직 및 알선수재 혐의에 대한 대법원 확정판결의 주요 내용을 보여준다. 권력형 비리에 대한 엄정한 사법적 단죄와 법치주의 확립이라는 가치, 그리고 형사재판에서의 엄격한 증거주의 및 대가성 입증 책임을 준수해야 하는 법적 원칙 간의 긴장 관계를 분석하시오. 이를 바탕으로 '대법원이 공직 임명 청탁과 연루된 거액의 금품 수수 혐의에 대해 하급심의 유죄 판단을 확정하고 총 9년의 형기를 완성한 것은 권력형 비리 근절과 사법 정의 실현을 위해 온전히 정당하다'라는 명제에 대해 찬성과 반대 중 한 입장을 택하여, 상대 입장의 핵심 논거를 검토하고 자신의 논지를 1,500~2,000자(공백 포함)로 전개하시오.",
+      "chars": 1810,
+      "stances": [
+        "찬성 — 권력형 비리 엄단과 사법 정의 실현"
+      ],
+      "lateEntry": null,
+      "threadId": "th-2026-12-04-55789e7a",
+      "version": 1,
+      "hasCorrections": false
+    }
+  ],
+  "counts": {
+    "published": 1,
+    "held": 0,
+    "failed": 0,
+    "deferredBudget": 0,
+    "candidates": 30
+  },
+  "heldSummary": [],
+  "noTopicReason": null,
+  "followUpNews": [
+    {
+      "threadId": "th-2026-11-20-1d9d7f6e",
+      "summary": "야권(개혁신당)의 대법원장 탄핵 반대 요구 및 대통령의 현장 반응 추가 보도",
+      "eventDate": "2026-12-03"
+    },
+    {
+      "threadId": "th-2026-11-19-060e9fd6",
+      "summary": "비상계엄 2주년 계기 군의 헌법 수호 및 국민 보호 다짐 발표",
+      "eventDate": "2026-12-03"
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-12-04T09:00:01+09:00",
+      "change": "주제 1건 발행"
+    }
+  ],
+  "test": false
+}
