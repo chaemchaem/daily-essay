@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-04T20:40:27+09:00",
-  "latestPublished": "2026-12-04",
+  "generatedAt": "2026-12-05T09:00:01+09:00",
+  "latestPublished": "2026-12-05",
   "issues": [
+    {
+      "date": "2026-12-05",
+      "number": 28,
+      "state": "published",
+      "stateLabel": "발행",
+      "count": 1,
+      "held": 0,
+      "topics": [
+        {
+          "id": "2026-12-05-5fc17114",
+          "title": "대법원장 탄핵 추진에 대한 전국법원장회의의 집단 성명 발표와 사법부 정치적 중립성의 한계",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "kind": "follow_up"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "number": 27,

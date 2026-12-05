@@ -3,7 +3,7 @@
   "title": "청와대, 국민안전 프로젝트 발표 및 가석방 없는 무기형 논의",
   "category": "society",
   "firstDate": "2026-11-16",
-  "lastDate": "2026-12-01",
+  "lastDate": "2026-12-05",
   "topics": [
     {
       "id": "2026-11-16-f055949e",
@@ -18,5 +18,36 @@
       "kind": "follow_up"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-05",
+      "summary": "세종 중학교 피습 사건 피의자의 신원(35세 김건학)이 공개되었다.",
+      "articles": [
+        {
+          "title": "‘2명 사상’ 세종 중학교 흉기난동 피의자 신상 공개···35세 김건학",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612041627001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-04T16:27:00+09:00"
+        },
+        {
+          "title": "세종시 중학교 흉기살인 피의자는 35세 김건학…경찰, 신상공개",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204158700063",
+          "publishedAt": "2026-12-04T18:05:33+09:00"
+        },
+        {
+          "title": "세종시 중학교 흉기살인 피의자는 35세 김건학…경찰, 신상공개",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878405&cooper=RSSREADER",
+          "publishedAt": "2026-12-04T18:36:00+09:00"
+        },
+        {
+          "title": "[랭킹뉴스] '35세 김건학'…세종시 중학교 흉기난동범 신상 공개",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878488&cooper=RSSREADER",
+          "publishedAt": "2026-12-04T19:43:00+09:00"
+        }
+      ]
+    }
+  ]
 }
