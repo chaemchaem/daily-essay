@@ -3,7 +3,7 @@
   "title": "엔비디아 젠슨 황 스파이 의혹 사임 후폭풍과 미 정부 갈등",
   "category": "world",
   "firstDate": "2026-11-14",
-  "lastDate": "2026-12-03",
+  "lastDate": "2026-12-06",
   "topics": [
     {
       "id": "2026-11-14-c2e85401",
@@ -160,6 +160,36 @@
           "outlet": "한국경제",
           "url": "https://www.hankyung.com/article/2026112609007",
           "publishedAt": "2026-11-26T07:56:47+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "하원 청문회 비공개 회의록 전문이 공개되며 젠슨 황 CEO의 불륜 경위와 개인적 진술 내용이 구체적으로 알려짐",
+      "articles": [
+        {
+          "title": "\"내가 먼저 접근\"…젠슨황, 청문회서 앨리스황과 관계 전말 증언",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205034900091",
+          "publishedAt": "2026-12-05T14:32:01+09:00"
+        },
+        {
+          "title": "젠슨 황 \"앨리스 황에 내가 먼저 접근\"…하원 청문회 회의록 공개",
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026120513277",
+          "publishedAt": "2026-12-05T15:46:32+09:00"
+        },
+        {
+          "title": "“내가 먼저 접근했다”…젠슨 황, 청문회서 ‘불륜 전말’ 증언",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612051912001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-05T19:12:00+09:00"
+        },
+        {
+          "title": "젠슨 황 \"앨리스 황에 내가 먼저 접근… 2024년부터 베이징 등서 성적 관계 맺어\"",
+          "outlet": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkprY1pUeUNKREZaRmhvdzZYUGNkWkgxQ1dLamc2ZW5ZT1hzdHpQSG5JM3ZOSkFKQlZaMnVoeVdEUEVjRzJ2YlB2MlpOczBfa1FhODZmTE5KT0FPNUhQaUo1anpYb09oRVRCTkxXUzMtUlUtMmZVdDVqaVhsQUE0ZmhPQ1RFeEx0ZENibFl1VlBJT2FnUVJRQlZFcUotUQ?oc=5",
+          "publishedAt": "2026-12-05T20:34:24+09:00"
         }
       ]
     }

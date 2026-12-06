@@ -3,7 +3,7 @@
   "title": "북 선전매체, '적대적 두 국가' 반영 개정 헌법 전문 공개",
   "category": "politics",
   "firstDate": "2026-11-12",
-  "lastDate": "2026-12-05",
+  "lastDate": "2026-12-06",
   "topics": [
     {
       "id": "2026-11-12-ea615cd6",
@@ -124,6 +124,36 @@
           "outlet": "조선일보",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObEIzLUtHTnpVVHp2dGxNU0Nia1ZKOW56a1JHMk9fekNvbWVoWVgzdGt3dllVS0N0VE52SXY5QW1RNG9CaDMxOUszeE5UaEE4SGVYYTdoRHdnQ0xoNTJ6Q1ZmRmcxR05zREh0SndQQ2pKN01UMXdOQlFwOUxSMWZTRkp2Wnp1ckdJLTYtaXpZbDZpUQ?oc=5",
           "publishedAt": "2026-12-05T00:37:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "트럼프 미 대통령이 언론 인터뷰를 통해 김정은 위원장과의 조기 회동 가능성을 재차 언급함",
+      "articles": [
+        {
+          "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205035300009",
+          "publishedAt": "2026-12-05T14:41:53+09:00"
+        },
+        {
+          "title": "트럼프 \"김정은과 아주 좋은 관계‥조만간 만날 것\"",
+          "outlet": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZWVLRG51MGhUMllQNHhyb1h1OGtCVmNDQ3FOZE0zR3hmQ1VaZ0xUdF9kYU16V25XN2NBbHhOZ19kUkczU3Vnd3c0QjVfTGtFYm1CWUwxSjZvSFhvQmg1S0JBekhuV0hNbUdrdXc1cFlwdXFN?oc=5",
+          "publishedAt": "2026-12-05T14:52:00+09:00"
+        },
+        {
+          "title": "트럼프 \"김정은과 두 번 만났다…조만간 만날 것\"",
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026120513087",
+          "publishedAt": "2026-12-05T15:10:53+09:00"
+        },
+        {
+          "title": "트럼프 “김정은과 조만간 만날 것…우리는 좋은 관계”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612051514001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-05T15:14:00+09:00"
         }
       ]
     }

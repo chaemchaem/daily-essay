@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-05",
+  "lastDate": "2026-12-06",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -190,6 +190,36 @@
           "outlet": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261203194800001",
           "publishedAt": "2026-12-03T21:55:18+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "야당이 대전 집회에 이어 경북 영주에서 대법원장 탄핵 반대 및 대통령 재판 재개 촉구 장외 규탄대회를 개최함",
+      "articles": [
+        {
+          "title": "張 \"曺탄핵, 개가 주인을 무는 짓\"…국힘, 경북 영주서 규탄대회",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205033500001",
+          "publishedAt": "2026-12-05T13:39:12+09:00"
+        },
+        {
+          "title": "장동혁 \"조희대 탄핵, 개가 주인을 무는 짓\"…국힘, 경북 영주서 규탄대회",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879052&cooper=RSSREADER",
+          "publishedAt": "2026-12-05T15:09:00+09:00"
+        },
+        {
+          "title": "국힘, 경북 영주서 장외집회... \"조희대 탄핵은 개가 주인 무는 짓\"",
+          "outlet": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTk9wZFN2SlRZcXB6ci02NzRvVEJZMmNMMVFWZENheGZ1eTViOThEQTRvNkFacjA5MnEtczRmbkc1X2F0ZGpnenVOZDd3Z1h3NWpoQzVzaVp2bWFqaUtuSmtkaEJqSFRFc0I2ZW5hX2VVdmtWQnVGTjRJaXo0eEN5cWEtazRyQQ?oc=5",
+          "publishedAt": "2026-12-05T15:50:20+09:00"
+        },
+        {
+          "title": "국힘, 경북 영주서 ‘조작기소 특검법’ 규탄 집회…“조희대 탄핵은 국민 탄핵”",
+          "outlet": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261205/135148103/1",
+          "publishedAt": "2026-12-05T17:30:31+09:00"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "title": "추경호 '계엄 표결 방해' 혐의 1심 무죄 선고",
   "category": "politics",
   "firstDate": "2026-11-19",
-  "lastDate": "2026-12-04",
+  "lastDate": "2026-12-06",
   "topics": [
     {
       "id": "2026-11-19-060e9fd6",
@@ -28,6 +28,30 @@
           "outlet": "KBS 뉴스",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbG9sLTNQN2VZbkE3NWhPM0RoQzNLNDBhRVVZMU55aVhrRlVfamN5Y2JqYThwd2NRallUbnczUmJWRlFhR3liWGItYXJadVJ3ZmY4eUhMX1hLSFMxblpPb1dOX2Z6OVpLbWxZZkpB?oc=5",
           "publishedAt": "2026-12-03T20:23:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "대통령이 내란사건 합동 특별수사본부를 직접 찾아 철저한 수사를 지시하고 관계자를 격려함",
+      "articles": [
+        {
+          "title": "李대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204163100001",
+          "publishedAt": "2026-12-04T18:38:52+09:00"
+        },
+        {
+          "title": "이 대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878528&cooper=RSSREADER",
+          "publishedAt": "2026-12-04T20:27:00+09:00"
+        },
+        {
+          "title": "이 대통령, 내란특수본 방문…“다시는 내란 꿈꿀 수 없도록 수사하라”",
+          "outlet": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hYWJMYjk3dm9VVmVWSk9FYm9pdWJXNzg3TFdPaC1pYkVuSzdnVURsRlVLRUJzNGE0aXg1LXU2WWctTjQtTDNqVGhOLTh1akJHNTdTUi1JVU9GSVRvZFdaV2ZvdTZGSGIxb3NiZ09ja3o0amct?oc=5",
+          "publishedAt": "2026-12-05T16:07:00+09:00"
         }
       ]
     }

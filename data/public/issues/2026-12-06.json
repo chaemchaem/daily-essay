@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-06",
+  "number": 29,
+  "state": "all_held",
+  "stateLabel": "검토 통과 주제 없음",
+  "window": {
+    "primaryStart": "2026-12-05T00:00:00+09:00",
+    "primaryEnd": "2026-12-06T00:00:00+09:00",
+    "overlapStart": "2026-12-03T00:00:00+09:00"
+  },
+  "infoCutoff": "2026-12-06T07:23:22+09:00",
+  "generatedAt": "2026-12-06T09:59:07+09:00",
+  "publishedAt": null,
+  "recovered": null,
+  "topics": [],
+  "counts": {
+    "published": 0,
+    "held": 1,
+    "failed": 0,
+    "deferredBudget": 0,
+    "candidates": 30
+  },
+  "heldSummary": [
+    {
+      "reason": "근거 부족",
+      "count": 1
+    }
+  ],
+  "noTopicReason": null,
+  "followUpNews": [
+    {
+      "threadId": "th-2026-11-26-1b64053c",
+      "summary": "트럼프 대통령이 공개 연설을 통해 미국 내 투자 미이행 시 최대 300% 관세를 부과하겠다고 한국을 직접 지목하며 압박 수위를 높임",
+      "eventDate": "2026-12-04"
+    },
+    {
+      "threadId": "th-2026-11-20-1d9d7f6e",
+      "summary": "야당이 대전 집회에 이어 경북 영주에서 대법원장 탄핵 반대 및 대통령 재판 재개 촉구 장외 규탄대회를 개최함",
+      "eventDate": "2026-12-05"
+    },
+    {
+      "threadId": "th-2026-11-14-c2e85401",
+      "summary": "하원 청문회 비공개 회의록 전문이 공개되며 젠슨 황 CEO의 불륜 경위와 개인적 진술 내용이 구체적으로 알려짐",
+      "eventDate": "2026-12-04"
+    },
+    {
+      "threadId": "th-2026-11-12-ea615cd6",
+      "summary": "트럼프 미 대통령이 언론 인터뷰를 통해 김정은 위원장과의 조기 회동 가능성을 재차 언급함",
+      "eventDate": "2026-12-04"
+    },
+    {
+      "threadId": "th-2026-11-19-060e9fd6",
+      "summary": "대통령이 내란사건 합동 특별수사본부를 직접 찾아 철저한 수사를 지시하고 관계자를 격려함",
+      "eventDate": "2026-12-04"
+    },
+    {
+      "threadId": "th-2026-11-17-7449b04c",
+      "summary": "국가시험(세무사, 수능, LEET 등)에 이어 고등학교 내신 평가 영역까지 AI 및 초소형 기기 부정행위 의혹과 수사가 확산됨",
+      "eventDate": "2026-12-05"
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-12-06T09:59:07+09:00",
+      "change": "상태 기록: all_held"
+    }
+  ],
+  "test": false
+}

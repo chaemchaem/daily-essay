@@ -3,7 +3,7 @@
   "title": "수능 앞두고 AI 부정행위 우려…정부 와이파이 차단 등 긴급 대책 추진",
   "category": "education",
   "firstDate": "2026-11-17",
-  "lastDate": "2026-11-30",
+  "lastDate": "2026-12-06",
   "topics": [
     {
       "id": "2026-11-17-7449b04c",
@@ -274,6 +274,30 @@
           "outlet": "SBS",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868697&cooper=RSSREADER",
           "publishedAt": "2026-11-29T18:40:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "국가시험(세무사, 수능, LEET 등)에 이어 고등학교 내신 평가 영역까지 AI 및 초소형 기기 부정행위 의혹과 수사가 확산됨",
+      "articles": [
+        {
+          "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612051043001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-05T10:43:00+09:00"
+        },
+        {
+          "title": "“머리에 카메라 숨겨 수학 外 전부 1등급”…‘내신냥이’ 수사",
+          "outlet": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15ZmpIQjRyTFV3WVFRc0F5bnFjSEFlTHY5VzlxOTYwd19zSEFMTG1pZXpTeEM0MjZ1NUcyeVFpb2d4N2NvUnp4TGtIRVQtY1FLVXc5NW5mWDc4MHlUVU5La0FNd0lzOU5oRi1DZDhaSEpZeUNSQmfSAWZBVV95cUxObVp6SVloRUpaUXRRdVk3eU0xNk14X19kVHRYYkVZRE5Dcld6SG8xN0lQQlcyekt1SWhVelFmMXRYRDJvY3RZMU1IeU44aXZXdm1kc2VZblE1QUxhQ3o5VDVuRmhPc3c?oc=5",
+          "publishedAt": "2026-12-05T14:25:00+09:00"
+        },
+        {
+          "title": "\"AI로 내신 1등급 받았다\"…부정행위 인증글에 경찰 조사",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879069&cooper=RSSREADER",
+          "publishedAt": "2026-12-05T15:34:00+09:00"
         }
       ]
     }
