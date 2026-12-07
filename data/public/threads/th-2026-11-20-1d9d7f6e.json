@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-06",
+  "lastDate": "2026-12-07",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -15,6 +15,12 @@
       "id": "2026-12-05-5fc17114",
       "issueDate": "2026-12-05",
       "title": "대법원장 탄핵 추진에 대한 전국법원장회의의 집단 성명 발표와 사법부 정치적 중립성의 한계",
+      "kind": "follow_up"
+    },
+    {
+      "id": "2026-12-07-d3f4a598",
+      "issueDate": "2026-12-07",
+      "title": "일선 판사들의 직급별 판사회의를 통한 집단적 의사 표명과 법관 자치의 헌법적 한계",
       "kind": "follow_up"
     }
   ],
@@ -220,6 +226,30 @@
           "outlet": "동아일보",
           "url": "https://www.donga.com/news/Politics/article/all/20261205/135148103/1",
           "publishedAt": "2026-12-05T17:30:31+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "야당(국민의힘)이 대전, 영주에 이어 경북 구미에서 대법원장 탄핵 반대 및 대통령 재판 재개 촉구 장외 규탄대회를 이어갔다는 정당 활동 소식",
+      "articles": [
+        {
+          "title": "국힘, 구미서 규탄대회…장동혁 \"李대통령이 내란\" 연일 강경발언",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206036700001",
+          "publishedAt": "2026-12-06T16:09:06+09:00"
+        },
+        {
+          "title": "국힘, 이번엔 경북 구미서 규탄대회‥장동혁 \"이 대통령이 내란\"",
+          "outlet": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yWHJNOXhaVXZ3SU9BeERBSWR4ai1meUJEcUkzcDZYM2FVQ1BROEpSNHBUVS1ESW5SRU5haGR0T3B2WkJSUGcwUDR0RmM2MWhISXczQXZ0bHRuUmhyQjNuT3VWWGlTaTYydFlzU2h2OGRabHJveVNmZNIBeEFVX3lxTE5RT0lzWTI3dmNldTVXUV9fZm5odlExNWp3aERVTEo4SGxRYjRWendleVlqcXN6WENzQVBVQVRkNDE2NjNZa2xJMk9RZVNvMFc0Y1BkdERKZmEwTDlIVlBOUXF5YTJPUzFuZkgxeG03T3hXY0pCTk5VOA?oc=5",
+          "publishedAt": "2026-12-06T16:55:17+09:00"
+        },
+        {
+          "title": "장동혁, 구미 규탄집회에서 \"이 대통령이 내란\"…연일 강경발언",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879964&cooper=RSSREADER",
+          "publishedAt": "2026-12-06T18:26:00+09:00"
         }
       ]
     }
