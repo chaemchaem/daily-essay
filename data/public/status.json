@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:42:07+09:00",
+  "generatedAt": "2026-12-08T15:27:52+09:00",
   "paused": false,
   "pausedReason": null,
   "schedule": {
@@ -25,6 +25,17 @@
   },
   "lock": null,
   "recentRuns": [
+    {
+      "id": "2026-12-08T1527-scheduled-2026-12-08",
+      "kind": "scheduled",
+      "targetDate": "2026-12-08",
+      "startedAt": "2026-12-08T15:27:52+09:00",
+      "finishedAt": "2026-12-08T15:27:52+09:00",
+      "outcome": "already_published",
+      "outcomeLabel": "already_published",
+      "failedStep": null,
+      "trigger": "cron"
+    },
     {
       "id": "2026-12-08T1442-scheduled-2026-12-08",
       "kind": "scheduled",
@@ -174,17 +185,6 @@
       "targetDate": "2026-12-04",
       "startedAt": "2026-12-04T02:22:23+09:00",
       "finishedAt": "2026-12-04T03:00:49+09:00",
-      "outcome": "ready",
-      "outcomeLabel": "발행 대기",
-      "failedStep": null,
-      "trigger": "cron"
-    },
-    {
-      "id": "2026-12-03T0039-scheduled-2026-12-03",
-      "kind": "scheduled",
-      "targetDate": "2026-12-03",
-      "startedAt": "2026-12-03T00:39:57+09:00",
-      "finishedAt": "2026-12-03T00:47:09+09:00",
       "outcome": "ready",
       "outcomeLabel": "발행 대기",
       "failedStep": null,
