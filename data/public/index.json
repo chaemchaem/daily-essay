@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-07T13:36:54+09:00",
-  "latestPublished": "2026-12-07",
+  "generatedAt": "2026-12-08T13:39:10+09:00",
+  "latestPublished": "2026-12-08",
   "issues": [
+    {
+      "date": "2026-12-08",
+      "number": 31,
+      "state": "published",
+      "stateLabel": "발행",
+      "count": 1,
+      "held": 0,
+      "topics": [
+        {
+          "id": "2026-12-08-d27bf31e",
+          "title": "촉법소년 연령 하향(만 14세→13세) 추진과 흉악범죄 엄벌주의 및 소년 보호·교화 간의 가치 충돌",
+          "category": "society",
+          "categoryLabel": "사회",
+          "kind": "new"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "number": 30,
