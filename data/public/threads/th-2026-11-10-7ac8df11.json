@@ -3,7 +3,7 @@
   "title": "이란 외무부, 한국의 청해부대 작전구역 확대·파병에 우려 표명",
   "category": "world",
   "firstDate": "2026-11-10",
-  "lastDate": "2026-11-28",
+  "lastDate": "2026-12-09",
   "topics": [
     {
       "id": "2026-11-10-7ac8df11",
@@ -70,6 +70,30 @@
           "outlet": "한국경제",
           "url": "https://www.hankyung.com/article/2026112857907",
           "publishedAt": "2026-11-28T07:33:36+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "summary": "미국 재무장관의 대이란 경제 압박 성과 및 군사 경고 발언",
+      "articles": [
+        {
+          "title": "美재무 \"이란 경제붕괴 '대공황'…美 공격하면 파괴적 대응\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209001900071",
+          "publishedAt": "2026-12-09T01:55:25+09:00"
+        },
+        {
+          "title": "미 재무 “이란 경제 대공황 수준···보복 공격 땐 파괴적 대응”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612090756001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-09T07:56:00+09:00"
+        },
+        {
+          "title": "미 재무 “이란 경제 대공황 수준···보복 공격 땐 파괴적 대응”",
+          "outlet": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uMWVUdW0yaWMtb0FlT25VaXRNN19EeWxtakJFV0pQZWdzVlhvVTFRWmVoZ1Jna09IU01hZHp2WHlyZ3hEX2sxb2xGVHdSYkxtTWZJTnZWNzZsdw?oc=5",
+          "publishedAt": "2026-12-09T07:56:00+09:00"
         }
       ]
     }

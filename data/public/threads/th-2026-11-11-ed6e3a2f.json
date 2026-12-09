@@ -3,7 +3,7 @@
   "title": "정부, '조작기소 특검법' 10일 국무회의 미상정…법리 검토 착수",
   "category": "politics",
   "firstDate": "2026-11-11",
-  "lastDate": "2026-11-30",
+  "lastDate": "2026-12-09",
   "topics": [
     {
       "id": "2026-11-11-ed6e3a2f",
@@ -214,6 +214,36 @@
           "outlet": "SBS",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868721&cooper=RSSREADER",
           "publishedAt": "2026-11-29T15:19:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "summary": "조작기소 특검팀 구성을 위한 특검보 7명이 최종 임명됨",
+      "articles": [
+        {
+          "title": "특검보 줄줄이 고사…'조작기소 특검' 인력난 우려 현실화",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208164400004",
+          "publishedAt": "2026-12-08T17:25:35+09:00"
+        },
+        {
+          "title": "[속보] 李대통령 '조작기소 특검' 특검보 7명 임명안 재가",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208171600001",
+          "publishedAt": "2026-12-08T17:58:17+09:00"
+        },
+        {
+          "title": "[속보] 이 대통령 ‘조작기소 특검’ 특검보 7명 임명안 재가",
+          "outlet": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xVUZXbFhlbHRJcjdUcTRGQmY3YmV3c2Q0ZEhndWdSb1lRVG9nbTBfNnF6VGFnZ0JrS3p1OWw3Tjh4a21yV2p6bElxR0VTWHk2bDB0ZU9R?oc=5",
+          "publishedAt": "2026-12-08T18:02:33+09:00"
+        },
+        {
+          "title": "李대통령, 조작기소 특검보 7명 임명…'내곡동 특검' 출신 합류",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208174100001",
+          "publishedAt": "2026-12-08T18:24:23+09:00"
         }
       ]
     }

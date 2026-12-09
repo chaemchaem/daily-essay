@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-08",
+  "lastDate": "2026-12-09",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -274,6 +274,24 @@
           "outlet": "MBC 뉴스",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sclBWV191WDVRQmtkV0QwUndOSHpvQkdYZ1pJSVJodUFfRVVRRU9jdllkXzhEdGVEdC1QY2xrWHlOS1FEdGZmbjlCM21YeHFDYmN4WXkwd3JsSkc2dU9TV1dxU2V1aGVOandpSjB4blNXRXJZLWNjetIBeEFVX3lxTE5FbmpySVFZM2VlM05DN1hkRGVCTTZxMW0zS3FmNm9ZZzdBT1puYXZfYUJINW03RzVPdl9GblhuYk5DbU9BalZ2SE5tSkRVV29jMWhxdUJmQ3FTSzE2SktETkVIQ2tVYjRtVHR3YnVCUXpTa1RjRlR1NA?oc=5",
           "publishedAt": "2026-12-07T18:19:44+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "summary": "서울중앙지법 판사회의에 이어 대구지법 부장판사들까지 대법원장 탄핵 반대 입장을 잇달아 표명함",
+      "articles": [
+        {
+          "title": "[속보] 서울중앙지법 부장판사들도 \"부당한 탄핵 등 정치적 시도 반대\"",
+          "outlet": "JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16cEJSYklfMGdUUWdxRkJ3RWMzUTNRV0lYOVdwZWJvT1hNLXFwSFZnQ1oxSmJ5eFVWSk1EZTAyN19TMVdsSXNrTDdBX3NsWEpYMnpfaA?oc=5",
+          "publishedAt": "2026-12-07T19:02:00+09:00"
+        },
+        {
+          "title": "대구지법 부장판사들 \"정치적 이유로 탄핵제도 남용 반대\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208133951053",
+          "publishedAt": "2026-12-08T15:54:02+09:00"
         }
       ]
     }

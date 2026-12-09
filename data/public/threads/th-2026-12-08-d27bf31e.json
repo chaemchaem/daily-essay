@@ -3,7 +3,7 @@
   "title": "법무부, 촉법소년 상한 연령 만 13세 미만으로 하향 추진",
   "category": "society",
   "firstDate": "2026-12-08",
-  "lastDate": "2026-12-08",
+  "lastDate": "2026-12-09",
   "topics": [
     {
       "id": "2026-12-08-d27bf31e",
@@ -12,5 +12,30 @@
       "kind": "new"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "정부의 만 13세 미만 촉법소년 연령 하향 추진 직후 12세 초등생 무면허 운전 사건이 발생함",
+      "articles": [
+        {
+          "title": "12세 초등생이 부모 차 몰고 인천서 수원까지 45㎞ ‘아찔한 무면허 운전’···경찰 검거",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612082232001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-08T22:32:00+09:00"
+        },
+        {
+          "title": "12세 초등생이 부모 차 몰고 인천서 수원까지 45㎞ ‘아찔한 무면허 운전’···경찰 검거",
+          "outlet": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Rlo4UkRrNzFNTjIwWXR5S3paUTROUzhQZzVDN2I1bE1xU2NQcHBWUkFkUl9IX3hBYWZVekNRcXJkLWJXOUdpYVhWS1gwZEFIZWd1X1lwUkJhdw?oc=5",
+          "publishedAt": "2026-12-08T22:32:00+09:00"
+        },
+        {
+          "title": "[단독] 부모 몰래 인천→수원 45㎞ 운전한 초등생",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883886&cooper=RSSREADER",
+          "publishedAt": "2026-12-09T10:08:00+09:00"
+        }
+      ]
+    }
+  ]
 }
