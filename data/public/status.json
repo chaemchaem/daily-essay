@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:34:28+09:00",
+  "generatedAt": "2026-12-11T16:57:03+09:00",
   "paused": false,
   "pausedReason": null,
   "schedule": {
@@ -8,23 +8,34 @@
     "timezone": "Asia/Seoul",
     "daily": true
   },
-  "nextScheduledPublish": "2026-12-11T09:00:00+09:00",
+  "nextScheduledPublish": "2026-12-12T09:00:00+09:00",
   "lastSuccessfulPublish": {
-    "date": "2026-12-09",
-    "publishedAt": "2026-12-09T10:38:06+09:00",
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-11T16:57:03+09:00",
     "count": 1
   },
   "today": {
-    "date": "2026-12-10",
-    "state": "all_held",
-    "stateLabel": "검토 통과 주제 없음",
-    "published": 0,
-    "held": 1,
+    "date": "2026-12-11",
+    "state": "published",
+    "stateLabel": "발행",
+    "published": 1,
+    "held": 0,
     "failedStage": null,
     "message": null
   },
   "lock": null,
   "recentRuns": [
+    {
+      "id": "2026-12-11T1641-scheduled-2026-12-11",
+      "kind": "scheduled",
+      "targetDate": "2026-12-11",
+      "startedAt": "2026-12-11T16:41:14+09:00",
+      "finishedAt": "2026-12-11T16:57:03+09:00",
+      "outcome": "published",
+      "outcomeLabel": "발행",
+      "failedStep": null,
+      "trigger": "cron"
+    },
     {
       "id": "2026-12-10T1719-scheduled-2026-12-10",
       "kind": "scheduled",
@@ -174,17 +185,6 @@
       "targetDate": "2026-12-06",
       "startedAt": "2026-12-06T08:16:30+09:00",
       "finishedAt": "2026-12-06T08:16:30+09:00",
-      "outcome": "all_held",
-      "outcomeLabel": "검토 통과 주제 없음",
-      "failedStep": null,
-      "trigger": "cron"
-    },
-    {
-      "id": "2026-12-06T0723-scheduled-2026-12-06",
-      "kind": "scheduled",
-      "targetDate": "2026-12-06",
-      "startedAt": "2026-12-06T07:23:22+09:00",
-      "finishedAt": "2026-12-06T07:27:35+09:00",
       "outcome": "all_held",
       "outcomeLabel": "검토 통과 주제 없음",
       "failedStep": null,
