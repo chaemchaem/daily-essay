@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "number": 35,
+  "state": "all_held",
+  "stateLabel": "검토 통과 주제 없음",
+  "window": {
+    "primaryStart": "2026-12-11T00:00:00+09:00",
+    "primaryEnd": "2026-12-12T00:00:00+09:00",
+    "overlapStart": "2026-12-09T00:00:00+09:00"
+  },
+  "infoCutoff": "2026-12-12T16:45:23+09:00",
+  "generatedAt": "2026-12-12T16:52:48+09:00",
+  "publishedAt": null,
+  "recovered": null,
+  "topics": [],
+  "counts": {
+    "published": 0,
+    "held": 4,
+    "failed": 0,
+    "deferredBudget": 0,
+    "candidates": 30
+  },
+  "heldSummary": [
+    {
+      "reason": "근거 부족",
+      "count": 4
+    }
+  ],
+  "noTopicReason": null,
+  "followUpNews": [
+    {
+      "threadId": "th-2026-11-27-c374f06e",
+      "summary": "한국은행 총재가 공개 세미나 대담을 통해 11월 기준금리 인상의 배경이 선제적 정책 여력 확보(호미론)에 있음을 밝히고 추가 대응 의지를 비유적으로 표명함",
+      "eventDate": "2026-12-11"
+    },
+    {
+      "threadId": "th-2026-11-26-1b64053c",
+      "summary": "미국 USTR 대표가 한국 기업의 중국산 중간재 원산지 세탁 문제를 직접 지목하며 무역법 301조 과잉생산 관세 부과의 정당성을 공식 압박함",
+      "eventDate": "2026-12-11"
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-12-12T16:52:48+09:00",
+      "change": "상태 기록: all_held"
+    }
+  ],
+  "test": false
+}

@@ -3,7 +3,7 @@
   "title": "미 USTR, 韓 과잉생산 관세 예고 및 최대 25% 인상 여지 제시",
   "category": "economy",
   "firstDate": "2026-11-26",
-  "lastDate": "2026-12-06",
+  "lastDate": "2026-12-12",
   "topics": [
     {
       "id": "2026-11-26-1b64053c",
@@ -40,6 +40,30 @@
           "outlet": "KBS 뉴스",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Nd1R3NFA3M0ZfOXh4S2V2a1RTckcwNmFCeHRqTmFpT3UzWW9SSXp4bHhXOGoyQ1hOTk1JWjdoRFUxVS04QjRpYlhQOGs2cXNJRVN1SlFPY0lJXzg?oc=5",
           "publishedAt": "2026-12-05T21:07:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "summary": "미국 USTR 대표가 한국 기업의 중국산 중간재 원산지 세탁 문제를 직접 지목하며 무역법 301조 과잉생산 관세 부과의 정당성을 공식 압박함",
+      "articles": [
+        {
+          "title": "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211175900009",
+          "publishedAt": "2026-12-11T20:44:05+09:00"
+        },
+        {
+          "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612112136001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-11T21:36:00+09:00"
+        },
+        {
+          "title": "“한국이 중국 부품 세탁해 판매”…미 무역대표, ‘표적 관세’ 정조준",
+          "outlet": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPa2hncExQNlFrSjdZU2pRdFhYd2RUVHowallCd0ZBY2gtSzVLeDZuSXRTR3h4OTFiMFJ2RXpTc3d5aFQtOF9SZHFCaUZhRGwtWjRid2NpMkhYM1k?oc=5",
+          "publishedAt": "2026-12-12T12:21:00+09:00"
         }
       ]
     }
