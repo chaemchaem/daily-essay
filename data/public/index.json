@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-12T21:29:11+09:00",
-  "latestPublished": "2026-12-11",
+  "generatedAt": "2026-12-13T15:26:05+09:00",
+  "latestPublished": "2026-12-13",
   "issues": [
+    {
+      "date": "2026-12-13",
+      "number": 36,
+      "state": "partial",
+      "stateLabel": "일부 발행",
+      "count": 1,
+      "held": 2,
+      "topics": [
+        {
+          "id": "2026-12-13-82e38696",
+          "title": "전문자격사 시험 AI 부정행위에 대한 10년 응시 제한 및 유사 시험 연계 배제의 헌법적 정당성",
+          "category": "education",
+          "categoryLabel": "교육",
+          "kind": "follow_up"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "number": 35,
