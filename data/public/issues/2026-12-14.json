@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "number": 37,
+  "state": "all_held",
+  "stateLabel": "검토 통과 주제 없음",
+  "window": {
+    "primaryStart": "2026-12-13T00:00:00+09:00",
+    "primaryEnd": "2026-12-14T00:00:00+09:00",
+    "overlapStart": "2026-12-11T00:00:00+09:00"
+  },
+  "infoCutoff": "2026-12-14T14:44:48+09:00",
+  "generatedAt": "2026-12-14T14:50:56+09:00",
+  "publishedAt": null,
+  "recovered": null,
+  "topics": [],
+  "counts": {
+    "published": 0,
+    "held": 2,
+    "failed": 0,
+    "deferredBudget": 0,
+    "candidates": 30
+  },
+  "heldSummary": [
+    {
+      "reason": "근거 부족",
+      "count": 2
+    }
+  ],
+  "noTopicReason": null,
+  "followUpNews": [
+    {
+      "threadId": "th-2026-11-27-c374f06e",
+      "summary": "한국은행 기준금리 인상의 배경인 글로벌 주요국 중앙은행들의 통화 긴축 기조 재개 전망이 재확인됨",
+      "eventDate": null
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-12-14T14:50:56+09:00",
+      "change": "상태 기록: all_held"
+    }
+  ],
+  "test": false
+}
