@@ -3,7 +3,7 @@
   "title": "정부, '조작기소 특검법' 10일 국무회의 미상정…법리 검토 착수",
   "category": "politics",
   "firstDate": "2026-11-11",
-  "lastDate": "2026-12-09",
+  "lastDate": "2026-12-15",
   "topics": [
     {
       "id": "2026-11-11-ed6e3a2f",
@@ -21,6 +21,12 @@
       "id": "2026-11-25-8813d64e",
       "issueDate": "2026-11-25",
       "title": "법무부 장관의 대통령 관련 사건 공소취소 수사지휘권 행사와 헌법적 한계",
+      "kind": "follow_up"
+    },
+    {
+      "id": "2026-12-15-6a18a4e8",
+      "issueDate": "2026-12-15",
+      "title": "대통령 관련 사건 수사 검사에 대한 면직 징계 처분과 검찰의 직무 독립성 간의 긴장",
       "kind": "follow_up"
     }
   ],
@@ -244,6 +250,30 @@
           "outlet": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261208174100001",
           "publishedAt": "2026-12-08T18:24:23+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "특검팀이 수사 착수를 위해 법무부 진상조사단 기록 인계 절차를 시작함.",
+      "articles": [
+        {
+          "title": "조작기소 특검, 검찰미래위 진상조사단에 기록 송부 요청",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215096500004",
+          "publishedAt": "2026-12-15T12:09:31+09:00"
+        },
+        {
+          "title": "조작기소 특검, 검찰미래위 진상조사단에 사건 기록 송부 요청",
+          "outlet": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUHpzNldkQllsNDFxWmxRQ2M2MFh5V05lNVVCaVB6MmR4YnZzLVNTRTdGeDROYXJoWkxfdVRDUkFzdC0wczNhS00wb182dkNzMFd4dE1veDdoeE5hOVJoTFlzU19VX0xQakNPY09oMlc5M04xZ3dmQnM0Y3llS3lOT3pZUEhIRFU?oc=5",
+          "publishedAt": "2026-12-15T12:59:20+09:00"
+        },
+        {
+          "title": "결론 못 낸 검찰미래위, 조작기소 특검에 자료 송부 요청받아",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612152049005/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-15T20:49:00+09:00"
         }
       ]
     }

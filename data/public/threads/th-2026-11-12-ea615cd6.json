@@ -3,7 +3,7 @@
   "title": "북 선전매체, '적대적 두 국가' 반영 개정 헌법 전문 공개",
   "category": "politics",
   "firstDate": "2026-11-12",
-  "lastDate": "2026-12-06",
+  "lastDate": "2026-12-15",
   "topics": [
     {
       "id": "2026-11-12-ea615cd6",
@@ -154,6 +154,30 @@
           "outlet": "경향신문",
           "url": "https://www.khan.co.kr/article/202612051514001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
           "publishedAt": "2026-12-05T15:14:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "G20 다자 외교 일정에 맞춘 북한의 핵기지 시찰 공개 및 한미 NCG 비난 성명.",
+      "articles": [
+        {
+          "title": "김정은, G20 맞춰 핵기지 방문…\"핵활동 가속·목표 재설정\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215014851504",
+          "publishedAt": "2026-12-15T11:53:45+09:00"
+        },
+        {
+          "title": "G20 맞춰 … 핵무기 기지 찾은 김정은",
+          "outlet": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12234927",
+          "publishedAt": "2026-12-15T17:43:53+09:00"
+        },
+        {
+          "title": "북, G20 개막일 맞춰 김정은 ‘중요 핵무기 기지 시찰’ 공개",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612152056005/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-15T20:56:00+09:00"
         }
       ]
     }

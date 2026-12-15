@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-11",
+  "lastDate": "2026-12-15",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -298,6 +298,96 @@
           "outlet": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261208133951053",
           "publishedAt": "2026-12-08T15:54:02+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "대법원장 탄핵소추 가결 이후 여당 및 지지층의 외신 대응과 거리 집회 등 장외 규탄 여론전이 확대됨.",
+      "articles": [
+        {
+          "title": "국민의힘 충남도의원들 \"조희대 대법원장 탄핵은 정치보복\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215080600063",
+          "publishedAt": "2026-12-15T11:05:41+09:00"
+        },
+        {
+          "title": "경남도의회·창원시의회 국민의힘, 대법원장 탄핵 규탄",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215103200052",
+          "publishedAt": "2026-12-15T13:34:58+09:00"
+        },
+        {
+          "title": "[바로이뉴스] '조희대 탄핵' 외신 여론전 나섰는데…\"들을수록 더 정치보복 같은데?\" 질문에 '진땀'",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893808&cooper=RSSREADER",
+          "publishedAt": "2026-12-15T14:13:00+09:00"
+        },
+        {
+          "title": "오세훈, '조희대 탄핵'에 \"국민의힘 시도지사 공동 대응 조율\"",
+          "outlet": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqX2tQLXZDWl9zdXA0Y0IxSUhQUkR0NDNqazBVWld4MHNQUzkxZGJoMVoxZHNSTXNqaGJOaWNBeU5zdnNwdF91MXBWeHJlRXl3TXJuR1gzcDkweGZYVkczdzNOTW80MFE0LU1NYTRfZjBoZ19rNDgxNNIBeEFVX3lxTE5ldkZCakVsbFpSa0NUTmpFLTYwSDA1VkxnNi10YUxhV0JndHJPMW12UUNQM3BlRlVsOFZlWUdleGdXWkVnQVplbExpOWE0LWc5cjJkcHJncHUwQmJ1dWtzdWxHZExVTUZQLVBCSmttNHB5OGxrTm0zeg?oc=5",
+          "publishedAt": "2026-12-15T17:01:46+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "여당 의원들의 정당 차원 출퇴근길 장외 여론전 및 서명운동 전개.",
+      "articles": [
+        {
+          "title": "한동훈, '조희대 탄핵·한준호 임명 철회' 온라인 서명운동 돌입",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214175700001",
+          "publishedAt": "2026-12-14T23:04:44+09:00"
+        },
+        {
+          "title": "국힘, 조희대 탄핵·한준호 임명 집중공세…출근길 여론전",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893222&cooper=RSSREADER",
+          "publishedAt": "2026-12-15T09:35:00+09:00"
+        },
+        {
+          "title": "국민의힘, 거리 여론전 돌입…\"조희대 탄핵·한준호 임명, 국민 심판\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894455&cooper=RSSREADER",
+          "publishedAt": "2026-12-15T18:08:00+09:00"
+        },
+        {
+          "title": "홍준표, 조희대 탄핵·한준호 임명에 “국민 상대 오기 부리면 파멸”",
+          "outlet": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12234986",
+          "publishedAt": "2026-12-15T19:36:31+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "전국법원장회의 및 일선 지방법원 판사회의에 이어 특허법원 판사들까지 집단 성명을 발표함.",
+      "articles": [
+        {
+          "title": "[속보] 특허법원 판사들 \"재판 독립 위협 시도, 결코 용인될 수 없어\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215175000063",
+          "publishedAt": "2026-12-15T18:04:34+09:00"
+        },
+        {
+          "title": "판사들 \"재판 독립 위협, 깊은 우려·유감\"",
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121519611",
+          "publishedAt": "2026-12-15T18:08:26+09:00"
+        },
+        {
+          "title": "[속보] 특허법원 판사들 \"재판 독립 위협 시도, 결코 용인될 수 없어\"",
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121520507",
+          "publishedAt": "2026-12-15T18:09:56+09:00"
+        },
+        {
+          "title": "[속보] 특허법원 판사들 \"재판 독립 위협 시도, 결코 용인될 수 없어\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894454&cooper=RSSREADER",
+          "publishedAt": "2026-12-15T18:14:00+09:00"
         }
       ]
     }

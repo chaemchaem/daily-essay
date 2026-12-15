@@ -3,7 +3,7 @@
   "title": "트럼프 행정부, 내년 1월 초 목표 러·우 종전 협상 추진 보도",
   "category": "world",
   "firstDate": "2026-11-22",
-  "lastDate": "2026-12-08",
+  "lastDate": "2026-12-15",
   "topics": [
     {
       "id": "2026-11-22-3063929f",
@@ -88,6 +88,24 @@
           "outlet": "나우뉴스",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Yd1E5NVBHZHVoMFhWUnQzWERFYU9jVVkxcFhzMk11SEp6ajVJZy1FQjhXWEpkQnJiaDZiSE9EZlVHYzU1LXRmVmhGUjkyWW5KN0RPMHhZNmszNzBZeWt3NXpGVEpNc0ZBVDNzY01xZFc?oc=5",
           "publishedAt": "2026-12-08T10:50:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "젤렌스키 우크라이나 대통령이 G20 정상회의에서 지지국들에 감사를 표하며 종전을 위해 러시아에 대한 압박을 지속해 줄 것을 호소했다.",
+      "articles": [
+        {
+          "title": "젤렌스키, G20서 우크라 지지 정상에 감사…종전위한 압박 호소",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215021400009",
+          "publishedAt": "2026-12-15T07:50:33+09:00"
+        },
+        {
+          "title": "젤렌스키, G20서 우크라이나 지지 정상에 감사…종전 위해 러시아 압박 호소",
+          "outlet": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3OTZwZmhTdC15NUM2U0dHci0wYzd2OUlTanM1bGFBSDR3VUh4SjA5WDlLbHVDak9VR2psazZMMmNWMFdvd09oTndsY1VwMlJYNzFnanA4c0dVYUk?oc=5",
+          "publishedAt": "2026-12-15T07:54:00+09:00"
         }
       ]
     }
