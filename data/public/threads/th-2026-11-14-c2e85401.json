@@ -3,7 +3,7 @@
   "title": "엔비디아 젠슨 황 스파이 의혹 사임 후폭풍과 미 정부 갈등",
   "category": "world",
   "firstDate": "2026-11-14",
-  "lastDate": "2026-12-06",
+  "lastDate": "2026-12-16",
   "topics": [
     {
       "id": "2026-11-14-c2e85401",
@@ -190,6 +190,30 @@
           "outlet": "조선일보",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkprY1pUeUNKREZaRmhvdzZYUGNkWkgxQ1dLamc2ZW5ZT1hzdHpQSG5JM3ZOSkFKQlZaMnVoeVdEUEVjRzJ2YlB2MlpOczBfa1FhODZmTE5KT0FPNUhQaUo1anpYb09oRVRCTkxXUzMtUlUtMmZVdDVqaVhsQUE0ZmhPQ1RFeEx0ZENibFl1VlBJT2FnUVJRQlZFcUotUQ?oc=5",
           "publishedAt": "2026-12-05T20:34:24+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "경영권에 복귀한 젠슨 황 엔비디아 CEO가 내년 1월 CES 기조연설자로 무대에 오르며 대외 공식 활동을 재개할 예정이다.",
+      "articles": [
+        {
+          "title": "젠슨황, 내년 1월 CES 무대 오른다…공식 대외활동 재개 시동",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216015400091",
+          "publishedAt": "2026-12-16T07:19:09+09:00"
+        },
+        {
+          "title": "젠슨황, 다음달 CES 무대 오른다…공식 대외활동 재개 시동",
+          "outlet": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLbkluODVGYTNHMUR6YnltNzNsd3NEdExBaXVnVVNfWFh6NzNRbldSY2M4a2xfUjVscWJYbUoyV3lFV0gyMEQ4TmFzTXp1bmtaZGZ3Y2FKN1dqTzViNk5mSFNFUzlob1E?oc=5",
+          "publishedAt": "2026-12-16T07:41:00+09:00"
+        },
+        {
+          "title": "엔비디아 젠슨 황, 대외활동 재개... 1월 CES 기조연설",
+          "outlet": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTVIxSHJjVDN0b3h2VnpYbFFfd1liVWpwNnkxYXotZ2F4MndVc25wUVk4Z3I2REd3UGRDNHM5SmVyVVZqUHYtWHNkUzhqZXRWX0JrZXR6UkMwZWVydkp4b05sOUdrb294a1U4ZXZkWXhQTElwMUwxNDhVSFdSRG0ydk5FYw?oc=5",
+          "publishedAt": "2026-12-16T07:54:00+09:00"
         }
       ]
     }

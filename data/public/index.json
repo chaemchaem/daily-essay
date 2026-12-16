@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-15T23:42:04+09:00",
-  "latestPublished": "2026-12-15",
+  "generatedAt": "2026-12-16T16:28:46+09:00",
+  "latestPublished": "2026-12-16",
   "issues": [
+    {
+      "date": "2026-12-16",
+      "number": 39,
+      "state": "partial",
+      "stateLabel": "일부 발행",
+      "count": 1,
+      "held": 2,
+      "topics": [
+        {
+          "id": "2026-12-16-a08a6ba4",
+          "title": "전시 국가 지도자의 거취 압박과 국제 중재의 정당성",
+          "category": "world",
+          "categoryLabel": "국제",
+          "kind": "follow_up"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "number": 38,
