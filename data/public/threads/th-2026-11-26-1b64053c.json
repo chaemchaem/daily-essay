@@ -3,7 +3,7 @@
   "title": "미 USTR, 韓 과잉생산 관세 예고 및 최대 25% 인상 여지 제시",
   "category": "economy",
   "firstDate": "2026-11-26",
-  "lastDate": "2026-12-12",
+  "lastDate": "2026-12-17",
   "topics": [
     {
       "id": "2026-11-26-1b64053c",
@@ -64,6 +64,30 @@
           "outlet": "KBS 뉴스",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPa2hncExQNlFrSjdZU2pRdFhYd2RUVHowallCd0ZBY2gtSzVLeDZuSXRTR3h4OTFiMFJ2RXpTc3d5aFQtOF9SZHFCaUZhRGwtWjRid2NpMkhYM1k?oc=5",
           "publishedAt": "2026-12-12T12:21:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "한미 통상 협상 과정에서 불거진 삼성전자 지분 요구 의혹에 대해 미 상무장관이 공식 부인하며 메시지를 공개함",
+      "articles": [
+        {
+          "title": "김정관 '삼성 지분요구' 보도 격분에…러트닉 \"FT 기사 내려야\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217008000071",
+          "publishedAt": "2026-12-17T05:38:49+09:00"
+        },
+        {
+          "title": "러트닉, ‘삼성 지분 요구’ 보도 부인하며 김정관 장관 메시지 공개···“FT 기사 내려야”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612170638001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-17T06:38:00+09:00"
+        },
+        {
+          "title": "러트닉 美 상무장관, ‘삼성 지분 15% 요구’ 보도 전면 부인… 기사 철회 요구",
+          "outlet": "조선일보",
+          "url": "https://www.chosun.com/international/international_general/2026/12/17/MMZDSZJQGVRTANJVMY4WIMJVHE/",
+          "publishedAt": "2026-12-17T07:20:31+09:00"
         }
       ]
     }
