@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-15",
+  "lastDate": "2026-12-18",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -388,6 +388,60 @@
           "outlet": "SBS",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894454&cooper=RSSREADER",
           "publishedAt": "2026-12-15T18:14:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "대법원장 탄핵소추에 대한 반발이 법원 내부를 넘어 대학가 학생총회로 확산됨",
+      "articles": [
+        {
+          "title": "고려대, 대법원장 탄핵소추 규탄 학생총회 참석자 집계 시작",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217178400004",
+          "publishedAt": "2026-12-17T18:27:49+09:00"
+        },
+        {
+          "title": "대학가도 曺탄핵 규탄 … 고려대, 학생총회 소집",
+          "outlet": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12237077",
+          "publishedAt": "2026-12-17T19:48:19+09:00"
+        },
+        {
+          "title": "[속보]‘조희대 탄핵소추 규탄’ 고려대 학생총회 무산되나···8시30분 기준 개의 정족수 미달",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612172034001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-17T20:34:00+09:00"
+        },
+        {
+          "title": "[속보]‘조희대 탄핵소추 규탄’ 고려대 학생총회, 자정까지 정족수 미달 계속",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612172309001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-17T23:09:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "탄핵소추 접수 이후 헌재 전원재판부의 첫 공식 평의가 개시됨",
+      "articles": [
+        {
+          "title": "조희대 탄핵심판 논의 본격화…헌재, 첫 전원재판부 평의 돌입(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217060000004",
+          "publishedAt": "2026-12-17T10:05:39+09:00"
+        },
+        {
+          "title": "헌재, 조희대 탄핵심판 첫 평의…8시간23분 만에 종료",
+          "outlet": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12237066",
+          "publishedAt": "2026-12-17T19:21:53+09:00"
+        },
+        {
+          "title": "조희대 탄핵심판 본격화…전원재판부 첫 평의",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898624&cooper=RSSREADER",
+          "publishedAt": "2026-12-18T00:17:00+09:00"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "title": "한미 국방장관 회담 개최 및 내년 초 SCM서 전작권 전환연도 논의 합의",
   "category": "politics",
   "firstDate": "2026-12-17",
-  "lastDate": "2026-12-17",
+  "lastDate": "2026-12-18",
   "topics": [
     {
       "id": "2026-12-17-9e5be52c",
@@ -12,5 +12,36 @@
       "kind": "new"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "한미 SCM의 전작권 전환 목표연도 논의 합의에 대해 군 원로 집단이 성명을 내고 반대 입장을 공식 표명함",
+      "articles": [
+        {
+          "title": "군 원로 142명 성명 \"사관학교 통폐합·무리한 전작권전환 중단\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217096900504",
+          "publishedAt": "2026-12-17T12:18:25+09:00"
+        },
+        {
+          "title": "軍 원로 143명 성명 \"사관학교 통폐합·무리한 전작권전환 중단\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217096951504",
+          "publishedAt": "2026-12-17T15:41:14+09:00"
+        },
+        {
+          "title": "軍원로 143명, 특별성명문 냈다... \"무리한 전작권 전환 당장 멈춰라\"",
+          "outlet": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd0dkYWtyNzR1cFVLZ1ZyT21XbHRXQ2xWMGxPRjZIclpwYXVDdWEyOVFzVWxnbmg4MjRlMDRFT0V1ZE4xc0JlRy1JVnBUN3Z5dnpIVG5MLWZIUWd1OUw0emVEMDJCN1BYc0FESW54cDdrbWk3U2QtcWNBRG1MVWIyNjVEOGVPQQ?oc=5",
+          "publishedAt": "2026-12-17T17:09:46+09:00"
+        },
+        {
+          "title": "“무리한 전작권 전환… 안보를 허무는 폭주”",
+          "outlet": "조선일보",
+          "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/18/SIE35TBYPJE6PFI5TOH3W3M6CU/",
+          "publishedAt": "2026-12-18T00:45:00+09:00"
+        }
+      ]
+    }
+  ]
 }

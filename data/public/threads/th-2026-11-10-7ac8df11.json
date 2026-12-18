@@ -3,7 +3,7 @@
   "title": "이란 외무부, 한국의 청해부대 작전구역 확대·파병에 우려 표명",
   "category": "world",
   "firstDate": "2026-11-10",
-  "lastDate": "2026-12-09",
+  "lastDate": "2026-12-18",
   "topics": [
     {
       "id": "2026-11-10-7ac8df11",
@@ -94,6 +94,30 @@
           "outlet": "경향신문",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uMWVUdW0yaWMtb0FlT25VaXRNN19EeWxtakJFV0pQZWdzVlhvVTFRWmVoZ1Jna09IU01hZHp2WHlyZ3hEX2sxb2xGVHdSYkxtTWZJTnZWNzZsdw?oc=5",
           "publishedAt": "2026-12-09T07:56:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "한국의 청해부대 작전구역 확대 추진의 배경이 된 호르무즈 해협에서 실제로 유조선 폭발 사건이 발생하고 이란 혁명수비대가 공세를 격상함.",
+      "articles": [
+        {
+          "title": "이란 혁수대 \"호르무즈서 유조선 폭발…'지능형 감시' 새 단계\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217189800079",
+          "publishedAt": "2026-12-17T22:40:23+09:00"
+        },
+        {
+          "title": "이란 혁수대 \"호르무즈서 유조선 폭발…'지능형 감시' 새 단계\"",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YSHBvWTVCRmprb2lIWnVhdUZPMTVWZGppM01Lc0xZU1k5TkpkZTNkc1ZxN2pudktvMW5EeDRmbG5iYzcxSnlfNmF5MWVMVGlJX3otb2NudFhFTUHSAWBBVV95cUxPMGFUWExvLWlQbmMzeDg5amdUWUh3VUx1dVdEZG9GV0V2SUtmakJ2dnNnRHhwbi1UMTFUU1pYd3JPN3hEVlZoT0tpSHdVLWFXakxpblBROUlXTEh2MDRERTc?oc=5",
+          "publishedAt": "2026-12-17T22:40:23+09:00"
+        },
+        {
+          "title": "이란 혁명수비대 \"호르무즈서 유조선 2척 폭발…미군 호위 작전 실패\"",
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121775167",
+          "publishedAt": "2026-12-17T22:58:10+09:00"
         }
       ]
     }
