@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-19",
+  "lastDate": "2026-12-21",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -592,6 +592,66 @@
           "outlet": "동아일보",
           "url": "https://www.donga.com/news/Politics/article/all/20261218/135228984/2",
           "publishedAt": "2026-12-19T01:40:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "헌재 탄핵심판을 앞두고 국회 소추 대리인단(대표 한동수 변호사 등 9명) 구성이 완료·발표됨",
+      "articles": [
+        {
+          "title": "[속보] ‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
+          "outlet": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZDdId2U3MzRVaVR0WHhRT0dsZllKeUFWWV9uS1FoSTFYYkVlUzJObXJ3TEJVZno1ek5mRVk2UU5NcmJVcGE1Wng0THIwbHFGMG1aM1p6RVJiZ9IBX0FVX3lxTFBzRENJNU1tZjFYYXBYZzUtY043YUdjV2RRWDBmeU9VVVdnYlJVWktkZFJGUnFlNTROMU5jc3BJWUFYMEhBVTNrRzhxTmc3M2t0UFBqX1Ita1J0cERPMThF?oc=5",
+          "publishedAt": "2026-12-20T10:49:00+09:00"
+        },
+        {
+          "title": "'曺 탄핵심판' 국회 대리인단에 '尹 징계주도' 한동수 등 9명",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220022300001",
+          "publishedAt": "2026-12-20T11:26:43+09:00"
+        },
+        {
+          "title": "曺탄핵심판 국회 대리인단 9人·대표는 한동수…\"전관보다 실력\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220022351001",
+          "publishedAt": "2026-12-20T12:34:38+09:00"
+        },
+        {
+          "title": "'조희대 탄핵심판' 국회 대리인단에 '윤석열 징계 주도' 한동수 등 9명",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901426&cooper=RSSREADER",
+          "publishedAt": "2026-12-20T15:18:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "민주당 대표가 탄핵 역풍 및 대학가 반발에 대해 '성장통'이라 규정하며 대학생과의 토론 등 정면 대응 방침을 밝힘",
+      "articles": [
+        {
+          "title": "김민석 \"조희대 탄핵, 민주주의 성장통…대학생 만나 토론\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901561&cooper=RSSREADER",
+          "publishedAt": "2026-12-20T15:15:00+09:00"
+        },
+        {
+          "title": "김민석 “탄핵은 대한민국 민주주의 성장통”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612202251005/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-20T22:51:00+09:00"
+        },
+        {
+          "title": "역풍에 당황한 與 “탄핵은 민주주의 성장통”",
+          "outlet": "조선일보",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/21/ORQ3YAN36FBIPFS6NMGPVLQBCM/",
+          "publishedAt": "2026-12-21T00:53:00+09:00"
+        },
+        {
+          "title": "지지율 추락에…金 \"曺탄핵 민주주의 성장통\"",
+          "outlet": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12238766",
+          "publishedAt": "2026-12-20T17:38:52+09:00"
         }
       ]
     }

@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-20T11:23:03+09:00",
-  "latestPublished": "2026-12-20",
+  "generatedAt": "2026-12-21T09:00:01+09:00",
+  "latestPublished": "2026-12-21",
   "issues": [
+    {
+      "date": "2026-12-21",
+      "number": 44,
+      "state": "published",
+      "stateLabel": "발행",
+      "count": 1,
+      "held": 0,
+      "topics": [
+        {
+          "id": "2026-12-21-3540ccff",
+          "title": "유엔 안보리 상임이사국 거부권에 기반한 사무총장 선출 구조와 다자주의 리더십의 대표성 간의 제도적 긴장",
+          "category": "world",
+          "categoryLabel": "국제",
+          "kind": "new"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "number": 43,

@@ -3,7 +3,7 @@
   "title": "정부 한은 본점 지방 이전 추진과 내부 반발",
   "category": "finance",
   "firstDate": "2026-12-20",
-  "lastDate": "2026-12-20",
+  "lastDate": "2026-12-21",
   "topics": [
     {
       "id": "2026-12-20-372dcd2a",
@@ -12,5 +12,54 @@
       "kind": "new"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "한국은행 본점 이전 논란과 관련해 세종시 지역 경제계가 공식 지지·환영 입장을 발표함",
+      "articles": [
+        {
+          "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220045900063",
+          "publishedAt": "2026-12-20T17:54:52+09:00"
+        },
+        {
+          "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WQW85RFNJQ2dUdS16T2pNYmtPbXhUODNSZGtVOHhVRVBIQ1NSa3NqNmpBSG96X0x0Y0ZOeGFyVW5TNWM0OENWYkh1eE5xMDJQeWdzcWw1Z0lQbDY2VG5QSdIBYEFVX3lxTE9WQW85RFNJQ2dUdS16T2pNYmtPbXhUODNSZGtVOHhVRVBIQ1NSa3NqNmpBSG96X0x0Y0ZOeGFyVW5TNWM0OENWYkh1eE5xMDJQeWdzcWw1Z0lQbDY2VG5QSQ?oc=5",
+          "publishedAt": "2026-12-20T17:54:52+09:00"
+        },
+        {
+          "title": "한국은행 지방 이전 …세종상의 “본점 세종 이전 적극 환영”",
+          "outlet": "행정수도뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzYzh4dUM4bjNweWVLeFpKUURIaURwaklWYnpxcXNLRklUZ0RJS1AxRkppLWNVSWYxMFZKQXlUcW4wWVpEOG9SVUZ2M1c1ckZpcVEzMlFadmE0N3JuUzdfOTViQlc5dw?oc=5",
+          "publishedAt": "2026-12-20T23:38:22+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "고위당정협의회에서 공공기관 지방 이전 지속 추진 공식화 및 청와대 세종 이전 계획 제시와 함께 한은 이전 원칙을 재확인함",
+      "articles": [
+        {
+          "title": "李대통령 \"청와대, 임기 안에 세종으로\"…한은 이전엔 \"전라도 퍼주기 아냐\"",
+          "outlet": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xc2NQN3Z3MXpwcHRnRlNkQVFaT09GMVEwUDhoaFBKT2M0OG9ZU2dHc1ROd1FsWXpPN0UtckVfbVR5QlJOam42Q3NKZGFhZEJuUDBaaE01RHRDcHZYejJqeFJqczV5QWtlaGdiatIBckFVX3lxTE9mRWlNdmp3UXBJX2xrMW9OSy14NDkwNUtDQUR6LWJzekdxNF9GcEJrVDJ5SnRwQkY0YUFaSlBfNDZNdnFZVmk2cnVEOWFFZVc1SmM4VFQ0MGMwcDczR0N6ZmhXdlgzbTJEWjA2YWhXN2VyZw?oc=5",
+          "publishedAt": "2026-12-20T20:37:16+09:00"
+        },
+        {
+          "title": "\"한은, 대의에 동참하라\"…\"전라도 퍼주기 아냐\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901689&cooper=RSSREADER",
+          "publishedAt": "2026-12-20T22:31:00+09:00"
+        },
+        {
+          "title": "‘전라도 퍼주기’ 지적에 李 “청와대도 세종 간다…한은, 이제 와서 ‘나만 빼고’?”",
+          "outlet": "주간조선",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16R2x1aVBIdEQ0SmVqV2FNZ2ZvQXBrTlMyc19nSFlUUVAyZTlJcExHRzFhUFdPcFFHOEZKZnpHOVV3MFBtcTRubHVueWE2R1hWdVZaaVhSTkFyQ050OGdzWXJId0dMaW1Kc2hj?oc=5",
+          "publishedAt": "2026-12-21T01:41:52+09:00"
+        }
+      ]
+    }
+  ]
 }
