@@ -3,7 +3,7 @@
   "title": "유엔 안보리 차기 사무총장 합의 불발…65년 만에 대행 체제 추진",
   "category": "world",
   "firstDate": "2026-12-21",
-  "lastDate": "2026-12-21",
+  "lastDate": "2026-12-22",
   "topics": [
     {
       "id": "2026-12-21-3540ccff",
@@ -12,5 +12,30 @@
       "kind": "new"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "전날 제안·합의 수준이었던 캐서린 폴라드 사무차장의 2개월 임시 수장 선출안이 안보리에서 만장일치로 공식 추천 의결됨",
+      "articles": [
+        {
+          "title": "유엔 사무총장, 65년 만에 대행 체제로",
+          "outlet": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vTTBSb0d6MjVROXpvSlpNRWJ4eVFyN0dsT3BJWnhPRW1EWnhLUEg5aEp1WTVIc0VQelA2THNJZ3JUdUJTQUo3dTM2SzM5WTk4WDZFbklNNTVhUdIBX0FVX3lxTE1aY3dxWjBhNTQ5TE92NXFpSWMyUGtFLWRIRlZ0Z3pxSmlzekRqdFA3dUl5dnpCRjFCNG1wYnp6bno3RE9MSzBKYllzZWRDQy1aLU1vak9XVGtGY3pCaTRR?oc=5",
+          "publishedAt": "2026-12-20T21:28:00+09:00"
+        },
+        {
+          "title": "유엔, 65년 만에 임시 수장 체제…안보리, 폴라드 만장일치 추천",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222011400072",
+          "publishedAt": "2026-12-22T06:31:11+09:00"
+        },
+        {
+          "title": "유엔, 65년만에 임시 수장 체제…폴라드, 두달만 총장직(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222011451072",
+          "publishedAt": "2026-12-22T07:16:56+09:00"
+        }
+      ]
+    }
+  ]
 }
