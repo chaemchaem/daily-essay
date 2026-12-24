@@ -3,7 +3,7 @@
   "title": "이란 외무부, 한국의 청해부대 작전구역 확대·파병에 우려 표명",
   "category": "world",
   "firstDate": "2026-11-10",
-  "lastDate": "2026-12-18",
+  "lastDate": "2026-12-24",
   "topics": [
     {
       "id": "2026-11-10-7ac8df11",
@@ -118,6 +118,60 @@
           "outlet": "한국경제",
           "url": "https://www.hankyung.com/article/2026121775167",
           "publishedAt": "2026-12-17T22:58:10+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "미국 대통령이 이스라엘 새 총리와의 회담에서 당장 이란 공격 계획이 없음을 밝힘",
+      "articles": [
+        {
+          "title": "신뢰 쌓는 미·이스라엘…트럼프 “당분간 이란전 계획 없다”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612232033025/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-23T20:33:02+09:00"
+        },
+        {
+          "title": "트럼프 “이란 공격 당장은 계획 없다”… 이스라엘 새총리에 힘 실어",
+          "outlet": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261224/135259317/2",
+          "publishedAt": "2026-12-24T04:30:00+09:00"
+        },
+        {
+          "title": "국제유가, 트럼프 '당장 이란 공격 계획없다' 발언에 3%대 급락",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224006000072",
+          "publishedAt": "2026-12-24T05:42:32+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "아이젠코트 신임 이스라엘 총리가 미국 마러라고에서 도널드 트럼프 대통령과 첫 정상회담을 가졌으며, 트럼프 대통령은 이란에 대한 즉각적인 추가 군사 타격 계획은 없다고 밝혔다.",
+      "articles": [
+        {
+          "title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223008800072",
+          "publishedAt": "2026-12-23T06:08:59+09:00"
+        },
+        {
+          "title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZmhUcVZoUmtra1RzbFc3X0p3MmgxWXVpWEtYNmJCMmgzWEVmTEZCMmR2Ym1qX0s2YjNGZWZFaWZOSHF2R2pOSWdFaVNhRk1VV21wcmowVTFBZzTSAWBBVV95cUxQbWpJUU1taFJZQ3MtbHgtbE43NHpUX0Rtd1NsRUROSUs0MEhFS0ozSjhTTTIxbGh2ZEtXeXQ3dllieGdxbVN0dTFtMHZySWpWa0FVdWxaLWdneTZySWlPdk4?oc=5",
+          "publishedAt": "2026-12-23T06:08:59+09:00"
+        },
+        {
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss",
+          "publishedAt": "2026-12-23T07:17:03+09:00"
+        },
+        {
+          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+          "publishedAt": "2026-12-23T09:57:38+09:00"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-23",
+  "lastDate": "2026-12-24",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -742,6 +742,36 @@
           "outlet": "동아일보",
           "url": "https://www.donga.com/news/Politics/article/all/20261223/135251006/2",
           "publishedAt": "2026-12-23T04:30:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "전날 서울대 등 수도권 일부 대학에서 전국 대학가로 학생총회 소집이 확산됨",
+      "articles": [
+        {
+          "title": "전남대, 曺탄핵소추 입장 논의 학생총회 소집",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223092100054",
+          "publishedAt": "2026-12-23T13:34:39+09:00"
+        },
+        {
+          "title": "아주대·경기대, '曺탄핵소추 규탄' 논의 학생총회 소집",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223140400061",
+          "publishedAt": "2026-12-23T16:33:32+09:00"
+        },
+        {
+          "title": "UNIST, '曺탄핵소추' 학생총회 29일 소집…울산대는 30일 추진",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223160900057",
+          "publishedAt": "2026-12-23T17:48:57+09:00"
+        },
+        {
+          "title": "조선대도 28일 曺탄핵소추 관련 학생총회 소집",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223176000054",
+          "publishedAt": "2026-12-23T20:09:13+09:00"
         }
       ]
     }
