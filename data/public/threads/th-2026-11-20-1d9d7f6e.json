@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-24",
+  "lastDate": "2026-12-25",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -772,6 +772,30 @@
           "outlet": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261223176000054",
           "publishedAt": "2026-12-23T20:09:13+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "전국 대학 총학생회 공동행동이 조희대 대법원장 탄핵 반대 총궐기 집회 이후 정치권 직접 접촉 및 책임 추궁 행보를 선언함",
+      "articles": [
+        {
+          "title": "'曺탄핵규탄' 총학생회 공동행동 \"정치권 책임있는 응답 들을때\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224134400004",
+          "publishedAt": "2026-12-24T16:36:14+09:00"
+        },
+        {
+          "title": "'조희대 탄핵규탄' 총학생회 공동행동 \"정치권 책임 있는 응답 들을 때\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909196&cooper=RSSREADER",
+          "publishedAt": "2026-12-24T20:44:00+09:00"
+        },
+        {
+          "title": "총학 공동행동 “이젠 정치권 응답 들을때… 책임 물어야”",
+          "outlet": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261225/135264875/2",
+          "publishedAt": "2026-12-25T01:40:00+09:00"
         }
       ]
     }

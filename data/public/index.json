@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-24T12:42:24+09:00",
-  "latestPublished": "2026-12-24",
+  "generatedAt": "2026-12-25T09:00:01+09:00",
+  "latestPublished": "2026-12-25",
   "issues": [
+    {
+      "date": "2026-12-25",
+      "number": 48,
+      "state": "partial",
+      "stateLabel": "일부 발행",
+      "count": 1,
+      "held": 2,
+      "topics": [
+        {
+          "id": "2026-12-25-6c9a9dc0",
+          "title": "위헌적 비상계엄령 하 군 수뇌부의 부작위에 대한 내란죄 성립 여부와 1심 무죄 판결의 헌법·법리적 정당성",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "kind": "follow_up"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "number": 47,
