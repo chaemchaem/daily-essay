@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-25T12:23:10+09:00",
-  "latestPublished": "2026-12-25",
+  "generatedAt": "2026-12-26T09:00:01+09:00",
+  "latestPublished": "2026-12-26",
   "issues": [
+    {
+      "date": "2026-12-26",
+      "number": 49,
+      "state": "partial",
+      "stateLabel": "일부 발행",
+      "count": 1,
+      "held": 1,
+      "topics": [
+        {
+          "id": "2026-12-26-bf1da4ba",
+          "title": "공공 디지털 행정 서비스의 이용 편의성과 사이버 보안·데이터 최소수집 원칙 간의 제도적 긴장",
+          "category": "society",
+          "categoryLabel": "사회",
+          "kind": "new"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "number": 48,
