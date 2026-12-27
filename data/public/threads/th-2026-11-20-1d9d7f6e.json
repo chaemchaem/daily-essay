@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-26",
+  "lastDate": "2026-12-27",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -820,6 +820,66 @@
           "outlet": "경향신문",
           "url": "https://www.khan.co.kr/article/202612251709001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
           "publishedAt": "2026-12-25T17:09:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "summary": "야권 유력 정치인의 탄핵 규탄 장외 집회 발언",
+      "articles": [
+        {
+          "title": "韓 \"李대통령이 탄핵 취소 말해야…이리 가면 끌려내려 올 것\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226041100001",
+          "publishedAt": "2026-12-26T16:41:41+09:00"
+        },
+        {
+          "title": "한동훈 “이 대통령이 탄핵 취소 말해야…이런 식으로 가다간 끌려내려올 것”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261659001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-26T16:59:00+09:00"
+        },
+        {
+          "title": "“이리 가면 끌려내려 올 것”…李대통령이 탄핵 취소 직접 말하라는 한동훈",
+          "outlet": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12243215",
+          "publishedAt": "2026-12-26T17:10:02+09:00"
+        },
+        {
+          "title": "한동훈 \"이 대통령이 탄핵 취소 말해야…민주공화정 지키자\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910534&cooper=RSSREADER",
+          "publishedAt": "2026-12-26T17:33:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "summary": "대법원장 탄핵 반대 여론의 청소년 계층 확산",
+      "articles": [
+        {
+          "title": "[영상] '曺탄핵 규탄' 대학생들 국회 앞 집결…전남대도 \"탄핵 반대\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224080700704",
+          "publishedAt": "2026-12-24T12:07:39+09:00"
+        },
+        {
+          "title": "중고생도 '탄핵 반대'…27일 낮 국회 앞 행진",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909943&cooper=RSSREADER",
+          "publishedAt": "2026-12-26T06:24:00+09:00"
+        },
+        {
+          "title": "중·고교생들도 ‘曺 탄핵 규탄’... 오늘 교복 입고 국회 앞으로",
+          "outlet": "조선일보",
+          "url": "https://www.chosun.com/national/national_general/2026/12/26/5XV4RCAJINDD3GJ2HXGM3UOKDY/",
+          "publishedAt": "2026-12-26T10:27:57+09:00"
+        },
+        {
+          "title": "“교복입고 국회 앞 서겠다”…대학생 이어 중고생도 ‘탄핵 규탄’ 행진",
+          "outlet": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261226/135268967/2",
+          "publishedAt": "2026-12-26T11:55:00+09:00"
         }
       ]
     }

@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-26T12:22:52+09:00",
-  "latestPublished": "2026-12-26",
+  "generatedAt": "2026-12-27T09:00:01+09:00",
+  "latestPublished": "2026-12-27",
   "issues": [
+    {
+      "date": "2026-12-27",
+      "number": 50,
+      "state": "partial",
+      "stateLabel": "일부 발행",
+      "count": 1,
+      "held": 3,
+      "topics": [
+        {
+          "id": "2026-12-27-398b3db8",
+          "title": "대학 정보보안을 위한 해외 IP 접속 제한 조치와 학술 서비스 접근성 간의 제도적 긴장",
+          "category": "education",
+          "categoryLabel": "교육",
+          "kind": "new"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "number": 49,
