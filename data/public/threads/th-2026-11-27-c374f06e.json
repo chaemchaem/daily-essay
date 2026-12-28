@@ -3,7 +3,7 @@
   "title": "한은 기준금리 3.25%로 인상 및 내년 성장률 4.1% 상향",
   "category": "finance",
   "firstDate": "2026-11-27",
-  "lastDate": "2026-12-14",
+  "lastDate": "2026-12-28",
   "topics": [
     {
       "id": "2026-11-27-c374f06e",
@@ -208,6 +208,36 @@
           "outlet": "더퍼블릭",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3aG9uei1kenpGRURQNWVHV0dRODVpSWxCMGNRRFRGaHZ4QUY0Z1JGcWFlN1JEN3ZKM19PX3NNR1JiTkJWVkc3MlozUGNJQ3dudlpyMnhrZmJvaDU0OURPd1RBazVaZTVzRHJlanF1SdIBb0FVX3lxTFB3aG9uei1kenpGRURQNWVHV0dRODVpSWxCMGNRRFRGaHZ4QUY0Z1JGcWFlN1JEN3ZKM19PX3NNR1JiTkJWVkc3MlozUGNJQ3dudlpyMnhrZmJvaDU0OURPd1RBazVaZTVzRHJlanF1SQ?oc=5",
           "publishedAt": "2026-12-14T13:55:28+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "summary": "연간 통화신용정책 운영방향이 발표되며 고물가 지속 전망 속 성장·금융안정 종합 고려 원칙이 제시됨",
+      "articles": [
+        {
+          "title": "한국은행, 물가·성장 흐름 고려해 기준금리 운용…금융안정 강화",
+          "outlet": "BBS불교방송",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSXNWX3hKaWlTMVZCUFU3aGVnYTZHbFRRRG8tNko0S3NpdU5NYXR3azhPUDdmWG82bi1KSG9OYnFLZDc1ZW5OMUI1MVB1UzV5NzJvYmZsS3l5bk9JR1ZKTVBZNWJvbHZ1NEJF?oc=5",
+          "publishedAt": "2026-12-27T12:00:00+09:00"
+        },
+        {
+          "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226048700002",
+          "publishedAt": "2026-12-27T12:00:01+09:00"
+        },
+        {
+          "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5",
+          "publishedAt": "2026-12-27T12:00:01+09:00"
+        },
+        {
+          "title": "한은 “상당 기간 고물가 지속…물가·성장 고려해 금리 결정”",
+          "outlet": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CMmR3SnRnZzVLcW1tS1dHR0NicHRQdzhoQkp4N3FOMzVHRTg0ZFJOOWZOSUtBeVR5UjdndmRmeVlQTTVFWjh1ajdkMmFWX0VpLTFQanRETnR6SkRVQWtEYjB1ZGI4Zw?oc=5",
+          "publishedAt": "2026-12-27T12:08:00+09:00"
         }
       ]
     }

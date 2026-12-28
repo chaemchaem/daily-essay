@@ -3,7 +3,7 @@
   "title": "이란 외무부, 한국의 청해부대 작전구역 확대·파병에 우려 표명",
   "category": "world",
   "firstDate": "2026-11-10",
-  "lastDate": "2026-12-24",
+  "lastDate": "2026-12-28",
   "topics": [
     {
       "id": "2026-11-10-7ac8df11",
@@ -172,6 +172,36 @@
           "outlet": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
           "publishedAt": "2026-12-23T09:57:38+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "summary": "이스라엘 신임 총리 취임 후 헤즈볼라 고위 사령관 표적 사살 및 공격 격상",
+      "articles": [
+        {
+          "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "publishedAt": "2026-12-27T14:40:00+09:00"
+        },
+        {
+          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+          "publishedAt": "2026-12-28T01:17:30+09:00"
+        },
+        {
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+          "publishedAt": "2026-12-28T02:51:10+09:00"
+        },
+        {
+          "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+          "publishedAt": "2026-12-28T03:18:58+09:00"
         }
       ]
     }

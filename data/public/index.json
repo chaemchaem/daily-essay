@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-27T11:51:17+09:00",
-  "latestPublished": "2026-12-27",
+  "generatedAt": "2026-12-28T09:00:01+09:00",
+  "latestPublished": "2026-12-28",
   "issues": [
+    {
+      "date": "2026-12-28",
+      "number": 51,
+      "state": "partial",
+      "stateLabel": "일부 발행",
+      "count": 1,
+      "held": 1,
+      "topics": [
+        {
+          "id": "2026-12-28-2d126c19",
+          "title": "청소년의 시국 현안 관련 집단적 정치 표현 활동과 미성년자 기본권 보장의 헌법적 한계",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "kind": "follow_up"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "number": 50,
