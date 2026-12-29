@@ -3,7 +3,7 @@
   "title": "정부 한은 본점 지방 이전 추진과 내부 반발",
   "category": "finance",
   "firstDate": "2026-12-20",
-  "lastDate": "2026-12-28",
+  "lastDate": "2026-12-29",
   "topics": [
     {
       "id": "2026-12-20-372dcd2a",
@@ -382,6 +382,66 @@
           "outlet": "MBC 뉴스",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YZXRVRTBLRWM5QnY3SkZpTTl4NTZhWmNsU3IzelE4cG5aV05LZ1pGdVFpbmtWbjJFdkVnTzh2TGQ4ZWV2ZmxrcjNtZ29ZbXdSWm91VEtka1piVUxvalJ1VHRuaVllaXFtWm1wdXEzWUFDVktrWWfSAXZBVV95cUxNbHBWNVR1Rm9lTHlqZDZDS0hySUtLNG9zV0NyZkFBWFJJR3NkNXYySmp0VXlhdDE5cDdaSlRJSUlwTDhUS1FzZ01WLWhybjVHUzFHc2Y3Ni1qX1ZTRVJ3M0tNNnlRczJGekZYdWNleFVabGQxMU9n?oc=5",
           "publishedAt": "2026-12-27T09:42:55+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "summary": "정부(국토부)가 한은 세종 이전과 관련된 정치적 압력설·보복설 등 소문을 공식 일축함.",
+      "articles": [
+        {
+          "title": "국토부 \"한국은행 이전, 대통령실 압력 행사설 사실 아냐\"",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aUGFHQVhYRnFtZ2pNa0toUGVvTGdqSUZuTVhsejBZR3AxQzlPNXNGa0NOQzd4dlpQai1DSWpKdG9kTTBROVk4VFcyYVZCcnRxLWwzbGNvUzdRR0U?oc=5",
+          "publishedAt": "2026-12-28T12:22:03+09:00"
+        },
+        {
+          "title": "정부 “한국은행 이전, 보복설 등 전혀 사실 아냐”",
+          "outlet": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZTNSY1RJY0g3Tk8tTjFQVE9fcEJZSUJjbTlsTXl0YnN2QUdFQm04eEJMM2lpRTlac3RZVWhhMS1VTlF4R0hhSG1qVnNadDZnb0taSUxPeHFQLW8?oc=5",
+          "publishedAt": "2026-12-28T13:59:00+09:00"
+        },
+        {
+          "title": "국토부 \"한국은행 이전, 대통령실 압력 행사설 사실 아냐\"",
+          "outlet": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tc2cxNXNDbDZLNnJaa3hxSDgzdHpSQ2xzMWtqTkNOdU4wLVVKU0RVNTNzc0RHYnRtVUJjZmVBUmgzamF5TEROM3VWaEFJTUUxdlM4QzNCcXNGTG5KOEg4UGVEUUhtRmZvdkQwM2JLYmNDeHNLR3fSAXZBVV95cUxOd0lmdUJ3dGpkZmVxRVc3dWJlamhYWnFvQlhpRHVwODNiazdRTUJPOHNwc3ktMmt4ZWMtQ2dQYkxBMmp3ZFBCY3JyV1V3Z0NDQkxITnpteFhvRWZ3eUFDeTgzYnhieHlBY0lueEpKMnlCcTluMWh3?oc=5",
+          "publishedAt": "2026-12-28T14:39:16+09:00"
+        },
+        {
+          "title": "정부 \"한국은행 이전, 대통령실 압력 행사설 사실 아냐\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228082451003",
+          "publishedAt": "2026-12-28T15:33:51+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "summary": "한은 세종 이전을 둘러싼 입법(한은법 개정) 필요성과 이전 재정 비용 등 구체적 쟁점이 보도됨.",
+      "articles": [
+        {
+          "title": "한국은행 세종 이전... '법 개정'이 관건",
+          "outlet": "굿모닝충청",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wRThHX2Q1WEdxMll3TC1HaFN3SE9qaVA1cEFzMHdEODZGQXhhbkJ4QkhodXhtOUhQeTlsYUNBNmh4Z2sxVjJkWXNoSGwwTkduVVJaSkFTNGI0M18yaG94VWtaMWFJSEdYMS1USE01WFN0Zw?oc=5",
+          "publishedAt": "2026-12-28T12:29:19+09:00"
+        },
+        {
+          "title": "국토부 “한국은행 세종 이전 보복 아니다…허위사실 유포 땐 수사 의뢰”",
+          "outlet": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pQ1JlcWkyQmkzTTR5NWxIaXUxajVGcnhnNVo2UnBUTlFMOU54MTVfM2lXZXlNa1YtYVRzNk1OLUhWVFR4RkFnNjh3S21UTTNvanBWR3V3VkprS1pMSDBOVHBGOEU?oc=5",
+          "publishedAt": "2026-12-28T15:19:25+09:00"
+        },
+        {
+          "title": "민주당 “한국은행 이전 춘천은 균형발전이고, 세종은 길들이기인가”",
+          "outlet": "강원일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVjZvZWVWdG1aSmF6aU5oRHlNWWF6ZzhpNGN3bmE5a19vNHFrVmVkN3ViU29UN0h1LUh2YXlXeHZPZl9fLUM0WXg0TGROQVFUdHJnU3R1Sk9iRXc?oc=5",
+          "publishedAt": "2026-12-28T15:29:29+09:00"
+        },
+        {
+          "title": "정부, 한은 이전 '보복설' 일축…허위사실 유포 시 수사 의뢰",
+          "outlet": "KBC광주방송",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44RG9iMTB0UEdYZGhWZzFNanF4ejcxUF9XUXdaN3VfVUlxVTVZdHd2NVlKMXc3TmNtSWhUMGxSVUNNbGZwR1BXZU5xSUhkTmJMeG5LaldtY0Z2VjdwSVdzSw?oc=5",
+          "publishedAt": "2026-12-28T17:15:01+09:00"
         }
       ]
     }

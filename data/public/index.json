@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-28T12:18:45+09:00",
-  "latestPublished": "2026-12-28",
+  "generatedAt": "2026-12-29T09:39:44+09:00",
+  "latestPublished": "2026-12-29",
   "issues": [
+    {
+      "date": "2026-12-29",
+      "number": 52,
+      "state": "published",
+      "stateLabel": "발행",
+      "count": 1,
+      "held": 0,
+      "topics": [
+        {
+          "id": "2026-12-29-60a68ce2",
+          "title": "안보 위협 제거를 명분으로 한 주권국가에 대한 일방적 정밀타격의 국제법적·규범적 정당성",
+          "category": "world",
+          "categoryLabel": "국제",
+          "kind": "new"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "number": 51,
