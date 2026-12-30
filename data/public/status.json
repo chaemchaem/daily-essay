@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:00:01+09:00",
+  "generatedAt": "2026-12-30T09:00:27+09:00",
   "paused": false,
   "pausedReason": null,
   "schedule": {
@@ -25,6 +25,17 @@
   },
   "lock": null,
   "recentRuns": [
+    {
+      "id": "2026-12-30T0900-scheduled-2026-12-30",
+      "kind": "scheduled",
+      "targetDate": "2026-12-30",
+      "startedAt": "2026-12-30T09:00:26+09:00",
+      "finishedAt": "2026-12-30T09:00:27+09:00",
+      "outcome": "partial",
+      "outcomeLabel": "일부 발행",
+      "failedStep": null,
+      "trigger": "cron"
+    },
     {
       "id": "2026-12-30T0651-scheduled-2026-12-30",
       "kind": "scheduled",
@@ -176,17 +187,6 @@
       "finishedAt": "2026-12-24T06:15:17+09:00",
       "outcome": "ready",
       "outcomeLabel": "발행 대기",
-      "failedStep": null,
-      "trigger": "cron"
-    },
-    {
-      "id": "2026-12-23T0900-scheduled-2026-12-23",
-      "kind": "scheduled",
-      "targetDate": "2026-12-23",
-      "startedAt": "2026-12-23T09:00:27+09:00",
-      "finishedAt": "2026-12-23T09:00:28+09:00",
-      "outcome": "partial",
-      "outcomeLabel": "일부 발행",
       "failedStep": null,
       "trigger": "cron"
     }
