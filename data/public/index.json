@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-29T13:57:07+09:00",
-  "latestPublished": "2026-12-29",
+  "generatedAt": "2026-12-30T09:00:01+09:00",
+  "latestPublished": "2026-12-30",
   "issues": [
+    {
+      "date": "2026-12-30",
+      "number": 53,
+      "state": "partial",
+      "stateLabel": "일부 발행",
+      "count": 1,
+      "held": 2,
+      "topics": [
+        {
+          "id": "2026-12-30-c2e01c23",
+          "title": "국가안보 목적의 경제·기술 제재에서 행정적 적법절차 통제와 전략적 봉쇄 실효성 간의 제도적 긴장",
+          "category": "world",
+          "categoryLabel": "국제",
+          "kind": "new"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "number": 52,
