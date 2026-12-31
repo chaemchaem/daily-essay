@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:44:16+09:00",
+  "generatedAt": "2026-12-31T09:00:01+09:00",
   "paused": false,
   "pausedReason": null,
   "schedule": {
@@ -8,23 +8,34 @@
     "timezone": "Asia/Seoul",
     "daily": true
   },
-  "nextScheduledPublish": "2026-12-31T09:00:00+09:00",
+  "nextScheduledPublish": "2027-01-01T09:00:00+09:00",
   "lastSuccessfulPublish": {
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-30T09:00:01+09:00",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T09:00:01+09:00",
     "count": 1
   },
   "today": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "state": "partial",
     "stateLabel": "일부 발행",
     "published": 1,
-    "held": 2,
+    "held": 1,
     "failedStage": null,
     "message": null
   },
   "lock": null,
   "recentRuns": [
+    {
+      "id": "2026-12-31T0628-scheduled-2026-12-31",
+      "kind": "scheduled",
+      "targetDate": "2026-12-31",
+      "startedAt": "2026-12-31T06:28:46+09:00",
+      "finishedAt": "2026-12-31T08:04:42+09:00",
+      "outcome": "ready",
+      "outcomeLabel": "발행 대기",
+      "failedStep": null,
+      "trigger": "cron"
+    },
     {
       "id": "2026-12-30T0945-scheduled-2026-12-30",
       "kind": "scheduled",
@@ -176,17 +187,6 @@
       "finishedAt": "2026-12-25T06:12:34+09:00",
       "outcome": "ready",
       "outcomeLabel": "발행 대기",
-      "failedStep": null,
-      "trigger": "cron"
-    },
-    {
-      "id": "2026-12-24T0900-scheduled-2026-12-24",
-      "kind": "scheduled",
-      "targetDate": "2026-12-24",
-      "startedAt": "2026-12-24T09:00:48+09:00",
-      "finishedAt": "2026-12-24T09:00:48+09:00",
-      "outcome": "already_published",
-      "outcomeLabel": "already_published",
       "failedStep": null,
       "trigger": "cron"
     }

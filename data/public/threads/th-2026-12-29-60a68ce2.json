@@ -3,7 +3,7 @@
   "title": "미국, 쿠바 아바나 항구 군사시설 공습…안보리 긴급회의 소집",
   "category": "world",
   "firstDate": "2026-12-29",
-  "lastDate": "2026-12-30",
+  "lastDate": "2026-12-31",
   "topics": [
     {
       "id": "2026-12-29-60a68ce2",
@@ -40,6 +40,30 @@
           "outlet": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
           "publishedAt": "2026-12-30T05:01:36+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "summary": "트럼프 대통령이 쿠바 공습의 제한적 성격을 의회에 통보하고 미주 내 공산주의 축출이라는 정치적 명분을 공식화함",
+      "articles": [
+        {
+          "title": "쿠바 공습 뒤 우군 결집한 트럼프…\"미주대륙서 공산주의 축출\"(종합2보)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230062552071",
+          "publishedAt": "2026-12-30T16:20:41+09:00"
+        },
+        {
+          "title": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026123022227",
+          "publishedAt": "2026-12-30T21:46:40+09:00"
+        },
+        {
+          "title": "트럼프, 쿠바 공습 하루 뒤 의회 통보… “이번 공습은 제한적”",
+          "outlet": "조선일보",
+          "url": "https://www.chosun.com/international/us/2026/12/31/7E2LUJX66FDBVFLXYEBHAAHSJY/",
+          "publishedAt": "2026-12-31T04:48:16+09:00"
         }
       ]
     }

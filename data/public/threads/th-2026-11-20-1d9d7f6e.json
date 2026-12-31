@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-28",
+  "lastDate": "2026-12-31",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -994,6 +994,36 @@
           "outlet": "한국경제",
           "url": "https://www.hankyung.com/article/2026122743797",
           "publishedAt": "2026-12-27T21:28:35+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "summary": "대법원장 탄핵 반대 청소년 집회 참여자에 대한 교육청의 동향 파악 의혹을 두고 정치권 공방 발생",
+      "articles": [
+        {
+          "title": "국힘 \"曺 탄핵반대 집회 참여 '학생 사찰' 전모 밝혀야\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230083500001",
+          "publishedAt": "2026-12-30T11:29:10+09:00"
+        },
+        {
+          "title": "국힘 “조희대 탄핵 반대 집회 참여 ’학생 사찰’ 전모 밝혀야“",
+          "outlet": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3VjlDOVBnd3NUYkJQeUZRSGc5akJFNW1CRmlNc2tZaFBGaGJ4d1hudl9zOVdzeUhhOFNTOFg1UGN0RmNiN29uZlZwQnluUWNEbHo2ZGtZeUNDNm56dTRQYndZZUVHZTA?oc=5",
+          "publishedAt": "2026-12-30T11:51:00+09:00"
+        },
+        {
+          "title": "국민의힘 \"조희대 탄핵 반대 집회 참여 '학생 사찰' 전모 밝혀야\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916417&cooper=RSSREADER",
+          "publishedAt": "2026-12-30T13:39:00+09:00"
+        },
+        {
+          "title": "국힘 \"曺 탄핵반대 집회 참여 '학생 사찰' 전모 밝혀야\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230083551001",
+          "publishedAt": "2026-12-30T16:16:34+09:00"
         }
       ]
     }

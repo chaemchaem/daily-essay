@@ -3,7 +3,7 @@
   "title": "북 선전매체, '적대적 두 국가' 반영 개정 헌법 전문 공개",
   "category": "politics",
   "firstDate": "2026-11-12",
-  "lastDate": "2026-12-24",
+  "lastDate": "2026-12-31",
   "topics": [
     {
       "id": "2026-11-12-ea615cd6",
@@ -256,6 +256,36 @@
           "outlet": "경향신문",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoUjZxZUZrUkNKMFhBcmJ0Y2llQTVrdmllaGdRX1hYdVI0N1A1dzVJV29JTG1oMFVQb1pOekxYMWx2VWV6SUwtOFNkaFNQb201SV85cUVzWEhSenRQdHdZ0gFfQVVfeXFMTk9tSlpPNTlxUjd5Ry0wM21ZU01KMzRPN1Fza3JxME9wTzMtV0hfZjFJamstaGpRM0Mtdk5fczloUzE5NjBTRWY4OEdVY1BsdGpZd2N1U3RaMVZzUXg1OEU?oc=5",
           "publishedAt": "2026-12-23T20:33:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "summary": "김정은 위원장이 대남 적대·무시 노선을 재확인하고 대미 정상외교 의사 및 ICBM 부대 가동 계획을 공식 언급함",
+      "articles": [
+        {
+          "title": "김정은 \"트럼프에 여전히 좋은 감정…韓은 무조건적 배척\"",
+          "outlet": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYXhMZ3lHWE02a3hlVnBvUmNQWEtiMmRJSEpNZ2hJMTNQelRMVG9JZUZjc1RWOUNUNDhGdEJ6eHlVNnFNVmJVNEFzWWpia2ZfNUQ1U2RGUUhfZDVQNW9HQmxR?oc=5",
+          "publishedAt": "2026-12-30T07:35:59+09:00"
+        },
+        {
+          "title": "김정은 \"아직도 트럼프에 좋은 감정…ICBM 부대 내달 새로 가동\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230013951504",
+          "publishedAt": "2026-12-30T09:17:09+09:00"
+        },
+        {
+          "title": "김정은 \"아직도 트럼프에 좋은 감정…ICBM 부대 내달 새로 가동\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03WUFqZDZPTmRfeVZnTXRBUHMtZmxGZFhyZy1HZ0NjdHU3YVZTWkJvendZYTdjejIwQ3pKdDRIVlRLcllsWmVuQjlWbXRBQU1sWmJ6MVFOejFubGfSAWBBVV95cUxQcHJVM3E5dUMyNXBRRnZEeTZZb0k2UFVZaUxETkNNUUxZU3VXOThTY1RPSTk5eFFFdjlrZmVLem5ySUs4eTZGX2lJVG1oMWdNYlpkRU5Nd0pad1lRT3Awa1A?oc=5",
+          "publishedAt": "2026-12-30T09:17:09+09:00"
+        },
+        {
+          "title": "김정은 \"트럼프에 아직 좋은 감정…韓 철저한 무시가 절대원칙\"(종합2보)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230013952504",
+          "publishedAt": "2026-12-30T15:39:17+09:00"
         }
       ]
     }

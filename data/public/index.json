@@ -5,9 +5,26 @@
     "description": "실제 시사 이슈를 골라 논술 문제와 검토를 거친 모범답안을 매일 오전 9시에 발행합니다.",
     "launchDate": "2026-11-08"
   },
-  "generatedAt": "2026-12-30T12:44:16+09:00",
-  "latestPublished": "2026-12-30",
+  "generatedAt": "2026-12-31T09:00:01+09:00",
+  "latestPublished": "2026-12-31",
   "issues": [
+    {
+      "date": "2026-12-31",
+      "number": 54,
+      "state": "partial",
+      "stateLabel": "일부 발행",
+      "count": 1,
+      "held": 1,
+      "topics": [
+        {
+          "id": "2026-12-31-bee63581",
+          "title": "보도전문채널 최다액출자자 승인 직권 취소와 신뢰보호·행정적 적법성 간의 제도적 긴장",
+          "category": "politics",
+          "categoryLabel": "정치",
+          "kind": "new"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "number": 53,
