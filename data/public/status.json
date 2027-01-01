@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:00:26+09:00",
+  "generatedAt": "2027-01-01T09:43:57+09:00",
   "paused": false,
   "pausedReason": null,
   "schedule": {
@@ -25,6 +25,17 @@
   },
   "lock": null,
   "recentRuns": [
+    {
+      "id": "2027-01-01T0943-scheduled-2027-01-01",
+      "kind": "scheduled",
+      "targetDate": "2027-01-01",
+      "startedAt": "2027-01-01T09:43:57+09:00",
+      "finishedAt": "2027-01-01T09:43:57+09:00",
+      "outcome": "already_published",
+      "outcomeLabel": "already_published",
+      "failedStep": null,
+      "trigger": "cron"
+    },
     {
       "id": "2027-01-01T0900-scheduled-2027-01-01",
       "kind": "scheduled",
@@ -176,17 +187,6 @@
       "finishedAt": "2026-12-27T09:00:30+09:00",
       "outcome": "partial",
       "outcomeLabel": "일부 발행",
-      "failedStep": null,
-      "trigger": "cron"
-    },
-    {
-      "id": "2026-12-27T0429-scheduled-2026-12-27",
-      "kind": "scheduled",
-      "targetDate": "2026-12-27",
-      "startedAt": "2026-12-27T04:29:10+09:00",
-      "finishedAt": "2026-12-27T05:32:57+09:00",
-      "outcome": "ready",
-      "outcomeLabel": "발행 대기",
       "failedStep": null,
       "trigger": "cron"
     }
