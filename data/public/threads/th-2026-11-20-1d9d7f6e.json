@@ -3,7 +3,7 @@
   "title": "대법원 한덕수 파기환송에 민주당 '조희대 대법원장 탄핵' 추진 결의",
   "category": "politics",
   "firstDate": "2026-11-20",
-  "lastDate": "2026-12-31",
+  "lastDate": "2027-01-01",
   "topics": [
     {
       "id": "2026-11-20-1d9d7f6e",
@@ -1024,6 +1024,84 @@
           "outlet": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261230083551001",
           "publishedAt": "2026-12-30T16:16:34+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "더불어민주당 김민석 대표가 2026년 12월 31일 의원총회에서 조희대 대법원장 탄핵소추를 둘러싼 당내 이견에 대해 탄핵 싸움에 모든 것을 다 걸고 추진하자고 주문했다.",
+      "articles": [
+        {
+          "title": "김민석, 의원총회서 \"이미 시작된 탄핵 싸움, 모든 걸 다 걸고 하자\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918688&cooper=RSSREADER",
+          "publishedAt": "2026-12-31T18:32:00+09:00"
+        },
+        {
+          "title": "與의총서 난상토론…김민석 \"탄핵 싸움에 모든 것 다 걸고 하자\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231149400001",
+          "publishedAt": "2026-12-31T18:36:28+09:00"
+        },
+        {
+          "title": "김민석, 의총서 “이미 시작된 탄핵 싸움, 모든 걸 다 걸고 하자”",
+          "outlet": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12247379",
+          "publishedAt": "2026-12-31T19:29:25+09:00"
+        },
+        {
+          "title": "김민석 “이미 시작 탄핵싸움, 모든걸 다걸자”",
+          "outlet": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261231/135300990/2",
+          "publishedAt": "2027-01-01T01:40:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "국회 조희대 대법원장 탄핵소추위원단이 감사원 답변서를 근거로 조 대법원장이 대법관 격려금 직접 지급 주체라고 주장하자 조 대법원장 측은 법원행정처장 소관이라고 반박하며 2026년 12월 31일 공방을 벌였다.",
+      "articles": [
+        {
+          "title": "탄핵소추단 \"감사원 '대법원장이 격려금 지급 주체' 답변\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231083400001",
+          "publishedAt": "2026-12-31T13:01:36+09:00"
+        },
+        {
+          "title": "탄핵소추단 \"감사원 '대법원장이 격려금 지급 주체' 답변\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918211&cooper=RSSREADER",
+          "publishedAt": "2026-12-31T13:19:00+09:00"
+        },
+        {
+          "title": "‘격려금 지급 주체’ 놓고 국회 탄핵소추단·조 대법원장 측 충돌",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612312045015/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-31T20:45:01+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "대학생 총학생회 공동행동이 대법원장 탄핵 철회를 요구하며 1월 8일 2차 총궐기 계획을 발표함",
+      "articles": [
+        {
+          "title": "대학생들 \"탄핵 철회 안하면 8일 여의도에서 2차 총궐기\"",
+          "outlet": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12247224",
+          "publishedAt": "2026-12-31T17:15:28+09:00"
+        },
+        {
+          "title": "“탄핵 철회 않으면 8일 2차 총궐기…이 대통령, 입장 밝혀라”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612312033015/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2026-12-31T20:33:01+09:00"
+        },
+        {
+          "title": "대학생들 “탄핵 철회 안하면 8일 2차 총궐기”",
+          "outlet": "조선일보",
+          "url": "https://www.chosun.com/national/regional/2027/01/01/47ZCHMFEMRAITOSJSZGBRH2QLA/",
+          "publishedAt": "2027-01-01T00:53:00+09:00"
         }
       ]
     }
