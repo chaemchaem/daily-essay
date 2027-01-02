@@ -3,7 +3,7 @@
   "title": "미국, 쿠바 아바나 항구 군사시설 공습…안보리 긴급회의 소집",
   "category": "world",
   "firstDate": "2026-12-29",
-  "lastDate": "2026-12-31",
+  "lastDate": "2027-01-02",
   "topics": [
     {
       "id": "2026-12-29-60a68ce2",
@@ -64,6 +64,60 @@
           "outlet": "조선일보",
           "url": "https://www.chosun.com/international/us/2026/12/31/7E2LUJX66FDBVFLXYEBHAAHSJY/",
           "publishedAt": "2026-12-31T04:48:16+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "summary": "미국의 쿠바 공습 이후 최고 실권자인 라울 카스트로가 첫 공식 대외 입장을 내놓음",
+      "articles": [
+        {
+          "title": "[속보] 쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있어\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101059100009",
+          "publishedAt": "2027-01-01T17:22:00+09:00"
+        },
+        {
+          "title": "쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있어\"",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101059500009",
+          "publishedAt": "2027-01-01T17:36:48+09:00"
+        },
+        {
+          "title": "쿠바 실권자 라울 카스트로 “모든 장애물 극복할 수 있어”",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202701011748011/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2027-01-01T17:48:01+09:00"
+        },
+        {
+          "title": "침묵 깬 쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있어\"(종합)",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101059551009",
+          "publishedAt": "2027-01-01T18:45:52+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "summary": "미국의 쿠바 공습 이후 북한 지도자가 쿠바에 반미 연대 축전을 발송함",
+      "articles": [
+        {
+          "title": "김정은, 쿠바 대통령에 \"적대세력 침략위협 맞서 자주권 수호\"",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919349&cooper=RSSREADER",
+          "publishedAt": "2027-01-01T09:40:00+09:00"
+        },
+        {
+          "title": "김정은 “적대세력 맞서 자주권 수호하자”…쿠바 혁명 68주년에 축전",
+          "outlet": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmRDdpLUhibFFvbFdkOF9WcDl2UzNIc0l4eGo5ODVEcTd4WF9VVUIwc2l1Nm82bHE2TmtOLUc2cnhDWkRYY09rNVRlc1NfeXFFVkxXaDBycmdodC04d0FNQmhUb24xa0lzNkxmRzM1VVNqZ2g4YlUw0gFmQVVfeXFMT0hINFpoMlBqOUtoOEhLZkh6dFFMVlhFRm5kVU84bmlUQXNoZW4tSWFCdTRRZkh4VFdvWmR5LVQ5eVJ4R2ZrN3h2X3hLVDQ0UHh2M1RiUVBaUWw4TEp4MUdVSFFfNHdB?oc=5",
+          "publishedAt": "2027-01-01T21:06:00+09:00"
+        },
+        {
+          "title": "김정은, 쿠바에 축전 “적대세력 맞서 자주권 수호를”",
+          "outlet": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20270101/135304526/2",
+          "publishedAt": "2027-01-02T01:40:00+09:00"
         }
       ]
     }

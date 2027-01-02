@@ -3,7 +3,7 @@
   "title": "정부 한은 본점 지방 이전 추진과 내부 반발",
   "category": "finance",
   "firstDate": "2026-12-20",
-  "lastDate": "2026-12-31",
+  "lastDate": "2027-01-02",
   "topics": [
     {
       "id": "2026-12-20-372dcd2a",
@@ -502,6 +502,36 @@
           "outlet": "뉴스티앤티",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhUlNkOS1yci1JZE01OUdtR0trczVlRThRdDEzLUtPUTc5djN1TS0tRXFOSWZXSkpSUDdaS1p3eVYtNzItWWVId2RCTFkzNWcycE5vMHVIMG81MzFtMjFPQ2xsWjBGWlFFOFE?oc=5",
           "publishedAt": "2026-12-30T16:01:21+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "summary": "한국은행 노조뿐 아니라 예금보험공사 등 6개 공공·금융기관 노조가 연대하여 광화문에서 대규모 집회를 열고 지방 이전 철회를 촉구했다.",
+      "articles": [
+        {
+          "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ta1I0dWZQSE5ocmJPU3F5S041YW11R2paS3kzOFNrRllqSFY1RmhlZnV0aDZLWGV2V3AwckR6eDZ5Zi1XZktxU05nMmZxQjJvLVdLWF90YmJOWEXSAWBBVV95cUxONmRpT21KdWpxMEo2R04xT2ZiLWtEVDFDOUhVMkRyWW00UmNxQkIzVFJoRmtrTndsdWdJS3NVS1FtWGozVzB0NktWa1hYS2c3Y0lVT3huT0tCOEdvM2ZuQm0?oc=5",
+          "publishedAt": "2026-12-31T07:39:58+09:00"
+        },
+        {
+          "title": "한은·예보 등 6개 기관 노조, 광화문서 지방 이전 반대 집회... 6000명 참석 예상",
+          "outlet": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON01ob3gzNm5hODRPX0xRZGNzNVpBQWNWY1ZwNDB3bDBCSU1WemhrTlJadzh0S3U0Ni0yY25GMUlBTk1xOW1hanptcGo0MlF4ZWlIbFRGUmtkdjBXUGZTWG1kejI0UDA1WnVsdmFUZDhVVjB5WXdDYTNvSk9qbm5oa2xtVi1NZ0RoejZjRmRB?oc=5",
+          "publishedAt": "2026-12-31T08:27:00+09:00"
+        },
+        {
+          "title": "한은·예보 등 노조 광화문 집결…지방 이전 반대",
+          "outlet": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdmNkSGFCM3Awc0tKVnhFUldtZnREaEdpUlBnY1hiZDJNUmNsQWMzdlBuemNtQ2NJOHBsc3QzSXFDTW5VaTRJUXE3TmFCZlJTNDBFakduRlhoU1XSAWBBVV95cUxQRU1tWUhXQUpVY2pBRnJHMWw5VkQ3LTNGdjZxWmlWMUpTRS1RVk9rNktvd3Q2X0I2WXNEaG9EZHBMVG5xTlJ5S1NBWDJsU2U1c0t6anN0ZnFUeUhaTkg4aFc?oc=5",
+          "publishedAt": "2026-12-31T11:05:05+09:00"
+        },
+        {
+          "title": "한은·예보 등 6개 기관 노조 광화문 집결…지방이전 철회 촉구",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231079500002",
+          "publishedAt": "2026-12-31T11:59:25+09:00"
         }
       ]
     }

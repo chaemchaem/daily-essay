@@ -1,0 +1,74 @@
+{
+  "date": "2027-01-02",
+  "number": 56,
+  "state": "all_held",
+  "stateLabel": "검토 통과 주제 없음",
+  "window": {
+    "primaryStart": "2027-01-01T00:00:00+09:00",
+    "primaryEnd": "2027-01-02T00:00:00+09:00",
+    "overlapStart": "2026-12-30T00:00:00+09:00"
+  },
+  "infoCutoff": "2027-01-02T06:44:19+09:00",
+  "generatedAt": "2027-01-02T09:45:04+09:00",
+  "publishedAt": null,
+  "recovered": null,
+  "topics": [],
+  "counts": {
+    "published": 0,
+    "held": 3,
+    "failed": 0,
+    "deferredBudget": 1,
+    "candidates": 30
+  },
+  "heldSummary": [
+    {
+      "reason": "검토 미통과(수정 상한 도달 또는 차단 항목)",
+      "count": 2
+    },
+    {
+      "reason": "근거 부족",
+      "count": 1
+    }
+  ],
+  "noTopicReason": null,
+  "followUpNews": [
+    {
+      "threadId": "th-2026-12-20-372dcd2a",
+      "summary": "한국은행 노조뿐 아니라 예금보험공사 등 6개 공공·금융기관 노조가 연대하여 광화문에서 대규모 집회를 열고 지방 이전 철회를 촉구했다.",
+      "eventDate": "2026-12-31"
+    },
+    {
+      "threadId": "th-2026-12-29-60a68ce2",
+      "summary": "미국의 쿠바 공습 이후 최고 실권자인 라울 카스트로가 첫 공식 대외 입장을 내놓음",
+      "eventDate": "2027-01-01"
+    },
+    {
+      "threadId": "th-2026-12-29-60a68ce2",
+      "summary": "미국의 쿠바 공습 이후 북한 지도자가 쿠바에 반미 연대 축전을 발송함",
+      "eventDate": "2027-01-01"
+    },
+    {
+      "threadId": "th-2026-12-27-398b3db8",
+      "summary": "연세대, 경희대에 이어 서울대에서도 학내 이메일 해킹으로 개인정보가 유출되는 피해 사례가 추가로 확인됨",
+      "eventDate": "2026-12-31"
+    },
+    {
+      "threadId": "th-2026-11-17-7449b04c",
+      "summary": "세무사 수석 합격자의 AI 부정행위 수법 관련 구체적 사실관계(가족·애인 계정 20여 개 차용)가 경찰 수사로 확인됨",
+      "eventDate": "2027-01-01"
+    },
+    {
+      "threadId": "th-2026-11-20-1d9d7f6e",
+      "summary": "문재인 전 대통령이 김민석 대표를 만나 대법원장 탄핵 역풍과 대학생들의 반발에 대해 유화적 입장과 당내 단결을 주문하는 메시지를 냄",
+      "eventDate": "2027-01-01"
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "at": "2027-01-02T09:45:04+09:00",
+      "change": "상태 기록: all_held"
+    }
+  ],
+  "test": false
+}

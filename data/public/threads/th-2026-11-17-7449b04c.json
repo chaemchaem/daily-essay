@@ -3,7 +3,7 @@
   "title": "수능 앞두고 AI 부정행위 우려…정부 와이파이 차단 등 긴급 대책 추진",
   "category": "education",
   "firstDate": "2026-11-17",
-  "lastDate": "2026-12-13",
+  "lastDate": "2027-01-02",
   "topics": [
     {
       "id": "2026-11-17-7449b04c",
@@ -304,6 +304,30 @@
           "outlet": "SBS",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879069&cooper=RSSREADER",
           "publishedAt": "2026-12-05T15:34:00+09:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "summary": "세무사 수석 합격자의 AI 부정행위 수법 관련 구체적 사실관계(가족·애인 계정 20여 개 차용)가 경찰 수사로 확인됨",
+      "articles": [
+        {
+          "title": "‘세무냥이’, 여친·가족에게 구글·AI 계정 20여개 빌려 시험 부정행위 활용",
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202701011640001/?amp%3Butm_medium=rss&amp%3Butm_campaign=total_news",
+          "publishedAt": "2027-01-01T16:40:00+09:00"
+        },
+        {
+          "title": "'세무사 수석', 애인·가족에게 AI계정 20여개 빌려 부정행위",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101055500004",
+          "publishedAt": "2027-01-01T16:51:09+09:00"
+        },
+        {
+          "title": "’세무사 수석’, 여자친구·가족에게 AI계정 빌려 부정행위",
+          "outlet": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNHZzaXBCUTNOekloODdsdWdaZVhQSHA3dnVPaG84ZHVzZzBNSjJnc3VVQnFGQkVQNnA0M1dpV0Vwb1NfSllFT1I1YjVVTG1sazhISGVLM25YYVRVTlhsWFByaXJscVk?oc=5",
+          "publishedAt": "2027-01-01T17:04:00+09:00"
         }
       ]
     }

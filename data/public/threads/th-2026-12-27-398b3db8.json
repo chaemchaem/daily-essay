@@ -3,7 +3,7 @@
   "title": "교육부, 대학가 해킹에 전국 380여 개 대학 해외 IP 접속 제한 권고",
   "category": "education",
   "firstDate": "2026-12-27",
-  "lastDate": "2026-12-27",
+  "lastDate": "2027-01-02",
   "topics": [
     {
       "id": "2026-12-27-398b3db8",
@@ -12,5 +12,30 @@
       "kind": "new"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2027-01-02",
+      "summary": "연세대, 경희대에 이어 서울대에서도 학내 이메일 해킹으로 개인정보가 유출되는 피해 사례가 추가로 확인됨",
+      "articles": [
+        {
+          "title": "서울대 구글 메일 이용자 개인정보 유출…대학가 해킹 '비상'",
+          "outlet": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101035300004",
+          "publishedAt": "2027-01-01T11:20:54+09:00"
+        },
+        {
+          "title": "서울대 구글 이메일 해킹... 이름·소속 등 개인정보 유출",
+          "outlet": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWIxODFTMzVMcUF3bjdyVGg3dGFHUlVvYUROZldCVVVfVG5selFybklmbXhacWw5ZkNsajU1TV80dEdXQ0Y2VldvT2sxOEZwdk00VmdubXZid1ZieTlNanFBTVlLcnVKMHJ2OEd5cVVFN3VsSER1NktpdDdYQ2xUdWUtN0lISTVYY2h6NnRFSV8?oc=5",
+          "publishedAt": "2027-01-01T13:22:53+09:00"
+        },
+        {
+          "title": "[자막뉴스] 한 달 만에 또 털린 서울대…연세대·경희대까지 대학가 해킹 비상",
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919566&cooper=RSSREADER",
+          "publishedAt": "2027-01-01T16:28:00+09:00"
+        }
+      ]
+    }
+  ]
 }
